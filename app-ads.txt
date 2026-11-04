@@ -1,0 +1,3 @@
+# app-ads.txt dla aplikacji Chessini.
+# Po założeniu konta AdMob wklej tu linijkę z AdMob (Aplikacje → app-ads.txt), np.:
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0

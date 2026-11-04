@@ -1,0 +1,106 @@
+/* Chessini — site styles. Fonts are served from this site (no Google Fonts),
+   so the site makes no requests to third parties and sets no cookies. */
+@font-face { font-family: "Inter"; src: url("Inter-400.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("Inter-600.ttf") format("truetype"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("Inter-700.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "DM Sans"; src: url("DMSans-400.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "DM Sans"; src: url("DMSans-500.ttf") format("truetype"); font-weight: 500; font-display: swap; }
+
+:root {
+  --brand: #0E5B3F;
+  --brand-dark: #0A4430;
+  --bg: #F8F6EF;
+  --surface: #FFFFFF;
+  --accent: #A7C9AF;
+  --gold: #D4B483;
+  --text: #1E1E1E;
+  --muted: #5E625C;
+  --line: #E4E0D2;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #131614;
+    --surface: #1C201D;
+    --text: #F1EFE8;
+    --muted: #A9ADA6;
+    --line: #2C312D;
+  }
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 400 17px/1.6 "DM Sans", system-ui, sans-serif;
+}
+h1, h2, h3, .brand { font-family: "Inter", system-ui, sans-serif; letter-spacing: -0.01em; }
+a { color: var(--brand); }
+@media (prefers-color-scheme: dark) { a { color: var(--accent); } }
+
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+
+/* Header */
+.top { display: flex; align-items: center; justify-content: space-between; padding: 18px 0; }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 20px; color: var(--text); text-decoration: none; }
+.brand img { width: 36px; height: 36px; border-radius: 9px; }
+.lang { font-size: 14px; color: var(--muted); }
+.lang a { color: var(--muted); }
+
+/* Hero */
+.hero {
+  background: var(--brand);
+  color: #fff;
+  border-radius: 28px;
+  padding: 56px 28px 0;
+  margin-top: 4px;
+  overflow: hidden;
+  text-align: center;
+}
+.tag { font: 600 12px/1 "Inter", sans-serif; letter-spacing: 0.14em; color: var(--accent); }
+.hero h1 { font-size: clamp(34px, 6vw, 56px); line-height: 1.08; margin: 16px auto 14px; max-width: 16ch; }
+.hero p { color: #D6E6DA; max-width: 34em; margin: 0 auto; font-size: 18px; }
+.badge {
+  display: inline-flex; align-items: center; gap: 10px;
+  margin: 28px 0 44px; padding: 13px 22px;
+  background: #fff; color: var(--brand); border-radius: 999px;
+  font: 700 16px/1 "Inter", sans-serif; text-decoration: none;
+}
+.badge small { font-weight: 600; color: #6B7C72; }
+.phones { display: flex; justify-content: center; gap: 18px; align-items: flex-end; }
+.phones img {
+  width: min(28vw, 250px);
+  border-radius: 22px 22px 0 0;
+  border: 6px solid #0B4A33; border-bottom: 0;
+  box-shadow: 0 -6px 30px rgba(0, 0, 0, 0.18);
+  display: block;
+}
+.phones img:nth-child(2) { width: min(31vw, 280px); }
+@media (max-width: 560px) {
+  .phones img:nth-child(1), .phones img:nth-child(3) { display: none; }
+  .phones img:nth-child(2) { width: 72vw; }
+}
+
+/* Features */
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 40px 0; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 22px; }
+.card h3 { margin: 0 0 6px; font-size: 18px; }
+.card p { margin: 0; color: var(--muted); font-size: 15.5px; }
+.ico { font-size: 28px; line-height: 1; margin-bottom: 10px; display: block; color: var(--brand); }
+@media (prefers-color-scheme: dark) { .ico { color: var(--accent); } }
+
+/* Footer */
+footer { border-top: 1px solid var(--line); margin-top: 48px; padding: 26px 0 40px; color: var(--muted); font-size: 14.5px; }
+footer .row { display: flex; flex-wrap: wrap; gap: 8px 22px; }
+footer a { color: var(--muted); }
+
+/* Document pages (privacy policy) */
+.doc { max-width: 760px; margin: 0 auto; padding: 8px 20px 40px; }
+.doc h1 { font-size: clamp(28px, 5vw, 40px); line-height: 1.15; margin: 18px 0 6px; }
+.doc .date { color: var(--muted); font-size: 15px; margin-bottom: 28px; }
+.doc h2 { font-size: 21px; margin: 36px 0 8px; }
+.doc ul { padding-left: 1.2em; }
+.doc li { margin: 4px 0; }
+.summary { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--brand); border-radius: 14px; padding: 16px 20px; }
+.summary ul { margin: 6px 0 0; }
