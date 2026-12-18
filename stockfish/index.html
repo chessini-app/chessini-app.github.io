@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stockfish w Chessini – kod źródłowy</title>
+<meta name="description" content="Kod źródłowy silnika Stockfish używanego przez aplikację Chessini (licencja GPL-3.0).">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon.png" sizes="64x64">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="../"><img src="../assets/logo.svg" alt="">Chessini</a>
+  </header>
+</div>
+
+<main class="doc">
+  <h1>Stockfish w Chessini</h1>
+  <p class="date">Stockfish 17.1 „light” · GNU General Public License v3</p>
+
+  <p>Funkcja „Analiza pozycji” w aplikacji Chessini używa silnika szachowego
+  <a href="https://stockfishchess.org/">Stockfish</a> (autorzy: zespół Stockfish, zob. plik AUTHORS
+  w źródłach). Stockfish jest wolnym oprogramowaniem na licencji
+  <a href="COPYING.txt">GNU GPL w wersji 3</a>. Działa w aplikacji jako osobny program; reszta
+  aplikacji z nim tylko rozmawia (protokół UCI).</p>
+
+  <p>Nasza wersja różni się od oryginalnego Stockfisha 17.1 jednym: używa wyłącznie małej sieci
+  neuronowej (3,5 MB), a dużej (75 MB) nigdy nie wczytuje. Sieć nie jest wbudowana w program –
+  aplikacja pobiera ją przy pierwszym użyciu z tej strony.</p>
+
+  <h2>Do pobrania</h2>
+  <ul>
+    <li><a href="chessini-stockfish-17.1-src.tar.gz">chessini-stockfish-17.1-src.tar.gz</a> – pełny kod źródłowy naszej wersji (z naszymi zmianami)</li>
+    <li><a href="chessini-light.patch">chessini-light.patch</a> – same zmiany względem Stockfisha 17.1 (tag <code>sf_17.1</code>)</li>
+    <li><a href="nn-37f18f62d772.nnue">nn-37f18f62d772.nnue</a> – sieć neuronowa (SHA-256 <code>37f18f62d772f3107e1d6aaca3898c130c3c86f2ab63e6555fbbca20635a899d</code>), ta sama co w <a href="https://github.com/official-stockfish/networks">official-stockfish/networks</a></li>
+    <li><a href="COPYING.txt">COPYING.txt</a> – tekst licencji GPL-3.0</li>
+  </ul>
+
+  <h2>Jak zbudować</h2>
+  <p>W katalogu <code>src</code>: <code>make build ARCH=armv8 COMP=ndk EXTRACXXFLAGS=-DNNUE_EMBEDDING_OFF</code>
+  (64-bitowe telefony, Android NDK) albo <code>ARCH=armv7-neon</code> (32-bitowe). Plik wynikowy
+  <code>stockfish</code> jest w aplikacji pod nazwą <code>libstockfish.so</code>.</p>
+
+  <h2>English</h2>
+  <p>Chessini's “Position analysis” uses the <a href="https://stockfishchess.org/">Stockfish</a> chess engine,
+  free software under the <a href="COPYING.txt">GNU GPL v3</a>, run as a separate program. Our build of
+  Stockfish 17.1 only uses the small neural network (3.5 MB) and never loads the big one; the network is
+  not embedded and the app downloads it from this page on first use. The complete corresponding source
+  (with our changes), the patch, and the network are linked above.</p>
+
+  <p>Pytania: <a href="mailto:chessini.support@gmail.com">chessini.support@gmail.com</a>.</p>
+</main>
+
+<div class="wrap">
+  <footer>
+    <div class="row">
+      <a href="../">Strona główna</a>
+      <a href="../terms.html">Regulamin</a>
+      <a href="../privacy.html">Polityka prywatności</a>
+    </div>
+    <p>© 2026 Chessini</p>
+  </footer>
+</div>
+</body>
+</html>

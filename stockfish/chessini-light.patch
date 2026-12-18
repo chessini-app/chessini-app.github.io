@@ -1,0 +1,114 @@
+diff --git a/src/engine.cpp b/src/engine.cpp
+index a4c0bb1..0e6b0ba 100644
+--- a/src/engine.cpp
++++ b/src/engine.cpp
+@@ -252,13 +252,11 @@ void Engine::set_ponderhit(bool b) { threads.main_manager()->ponder = b; }
+ // network related
+ 
+ void Engine::verify_networks() const {
+-    networks->big.verify(options["EvalFile"], onVerifyNetworks);
+     networks->small.verify(options["EvalFileSmall"], onVerifyNetworks);
+ }
+ 
+ void Engine::load_networks() {
+     networks.modify_and_replicate([this](NN::Networks& networks_) {
+-        networks_.big.load(binaryDirectory, options["EvalFile"]);
+         networks_.small.load(binaryDirectory, options["EvalFileSmall"]);
+     });
+     threads.clear();
+diff --git a/src/evaluate.cpp b/src/evaluate.cpp
+index ccb089d..9e92005 100644
+--- a/src/evaluate.cpp
++++ b/src/evaluate.cpp
+@@ -60,20 +60,11 @@ Value Eval::evaluate(const Eval::NNUE::Networks&    networks,
+ 
+     assert(!pos.checkers());
+ 
+-    bool smallNet           = use_smallnet(pos);
+-    auto [psqt, positional] = smallNet ? networks.small.evaluate(pos, accumulators, &caches.small)
+-                                       : networks.big.evaluate(pos, accumulators, &caches.big);
++    // Chessini light build: only the small network is shipped and used.
++    auto [psqt, positional] = networks.small.evaluate(pos, accumulators, &caches.small);
+ 
+     Value nnue = (125 * psqt + 131 * positional) / 128;
+ 
+-    // Re-evaluate the position when higher eval accuracy is worth the time spent
+-    if (smallNet && (std::abs(nnue) < 236))
+-    {
+-        std::tie(psqt, positional) = networks.big.evaluate(pos, accumulators, &caches.big);
+-        nnue                       = (125 * psqt + 131 * positional) / 128;
+-        smallNet                   = false;
+-    }
+-
+     // Blend optimism and eval with nnue complexity
+     int nnueComplexity = std::abs(psqt - positional);
+     optimism += optimism * nnueComplexity / 468;
+@@ -95,34 +86,8 @@ Value Eval::evaluate(const Eval::NNUE::Networks&    networks,
+ // a string (suitable for outputting to stdout) that contains the detailed
+ // descriptions and values of each evaluation term. Useful for debugging.
+ // Trace scores are from white's point of view
+-std::string Eval::trace(Position& pos, const Eval::NNUE::Networks& networks) {
+-
+-    if (pos.checkers())
+-        return "Final evaluation: none (in check)";
+-
+-    Eval::NNUE::AccumulatorStack accumulators;
+-    auto                         caches = std::make_unique<Eval::NNUE::AccumulatorCaches>(networks);
+-
+-    accumulators.reset(pos, networks, *caches);
+-
+-    std::stringstream ss;
+-    ss << std::showpoint << std::noshowpos << std::fixed << std::setprecision(2);
+-    ss << '\n' << NNUE::trace(pos, networks, *caches) << '\n';
+-
+-    ss << std::showpoint << std::showpos << std::fixed << std::setprecision(2) << std::setw(15);
+-
+-    auto [psqt, positional] = networks.big.evaluate(pos, accumulators, &caches->big);
+-    Value v                 = psqt + positional;
+-    v                       = pos.side_to_move() == WHITE ? v : -v;
+-    ss << "NNUE evaluation        " << 0.01 * UCIEngine::to_cp(v, pos) << " (white side)\n";
+-
+-    v = evaluate(networks, pos, accumulators, *caches, VALUE_ZERO);
+-    v = pos.side_to_move() == WHITE ? v : -v;
+-    ss << "Final evaluation       " << 0.01 * UCIEngine::to_cp(v, pos) << " (white side)";
+-    ss << " [with scaled NNUE, ...]";
+-    ss << "\n";
+-
+-    return ss.str();
++std::string Eval::trace(Position&, const Eval::NNUE::Networks&) {
++    return "Eval trace is not available in the Chessini light build (small network only).\n";
+ }
+ 
+ }  // namespace Stockfish
+diff --git a/src/nnue/nnue_accumulator.cpp b/src/nnue/nnue_accumulator.cpp
+index d693cc0..18ddbd4 100644
+--- a/src/nnue/nnue_accumulator.cpp
++++ b/src/nnue/nnue_accumulator.cpp
+@@ -84,12 +84,7 @@ void AccumulatorStack::reset(const Position&    rootPos,
+                              AccumulatorCaches& caches) noexcept {
+     m_current_idx = 1;
+ 
+-    update_accumulator_refresh_cache<WHITE, TransformedFeatureDimensionsBig,
+-                                     &AccumulatorState::accumulatorBig>(
+-      *networks.big.featureTransformer, rootPos, m_accumulators[0], caches.big);
+-    update_accumulator_refresh_cache<BLACK, TransformedFeatureDimensionsBig,
+-                                     &AccumulatorState::accumulatorBig>(
+-      *networks.big.featureTransformer, rootPos, m_accumulators[0], caches.big);
++    // Chessini light build: the big network is never loaded.
+ 
+     update_accumulator_refresh_cache<WHITE, TransformedFeatureDimensionsSmall,
+                                      &AccumulatorState::accumulatorSmall>(
+diff --git a/src/nnue/nnue_accumulator.h b/src/nnue/nnue_accumulator.h
+index 362ea83..b375a0c 100644
+--- a/src/nnue/nnue_accumulator.h
++++ b/src/nnue/nnue_accumulator.h
+@@ -107,8 +107,7 @@ struct AccumulatorCaches {
+ 
+     template<typename Networks>
+     void clear(const Networks& networks) {
+-        big.clear(networks.big);
+-        small.clear(networks.small);
++        small.clear(networks.small);  // Chessini light build: no big network
+     }
+ 
+     Cache<TransformedFeatureDimensionsBig>   big;
