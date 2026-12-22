@@ -1,0 +1,294 @@
+{
+  "version": 1,
+  "updated": "2026-12-22T22:35:51Z",
+  "items": [
+    {
+      "id": "wrb-istanbul-preview",
+      "date": "2026-12-22",
+      "category": "tournament",
+      "important": true,
+      "title": {
+        "pl": "Stambuł czeka na mistrzostwa świata w szachach szybkich i błyskawicznych",
+        "en": "Istanbul gets ready for the World Rapid and Blitz Championships",
+        "ru": "Стамбул ждёт чемпионаты мира по рапиду и блицу",
+        "hi": "इस्तांबुल में विश्व रैपिड और ब्लिट्ज़ चैंपियनशिप की तैयारी"
+      },
+      "summary": {
+        "pl": "Od 26 do 30 grudnia w Stambule najlepsi zagrają o cztery tytuły: w szachach szybkich i błyskawicznych, w turnieju otwartym i kobiet. Magnus Carlsen broni obu tytułów. Na liście zgłoszonych są też Fabiano Caruana i Jan-Krzysztof Duda.",
+        "en": "From 26 to 30 December the best players meet in Istanbul to fight for four titles: rapid and blitz, open and women's. Magnus Carlsen defends both of his titles. Fabiano Caruana and Poland's Jan-Krzysztof Duda are on the list of registered players too.",
+        "ru": "С 26 по 30 декабря сильнейшие шахматисты разыграют в Стамбуле четыре титула: в рапиде и блице, в открытом и женском турнирах. Магнус Карлсен защищает оба титула. В списке заявленных есть также Фабиано Каруана и поляк Ян-Кшиштоф Дуда.",
+        "hi": "26 से 30 दिसंबर तक इस्तांबुल में दुनिया के सबसे अच्छे खिलाड़ी चार ख़िताबों के लिए खेलेंगे: रैपिड और ब्लिट्ज़, ओपन और महिला वर्ग में। मैग्नस कार्लसन अपने दोनों ख़िताब बचाने उतरेंगे। पंजीकृत खिलाड़ियों में फैबियानो कारुआना और पोलैंड के यान-क्शिश्तोफ़ डूडा भी हैं।"
+      },
+      "source": {
+        "name": "FIDE",
+        "url": "https://www.fide.com/istanbul-prepares-for-a-spectacular-end-to-the-chess-year/"
+      }
+    },
+    {
+      "id": "gashimov-memorial-niemann",
+      "date": "2026-12-21",
+      "category": "tournament",
+      "title": {
+        "pl": "Hans Niemann wygrał Memoriał Gaszimowa",
+        "en": "Hans Niemann wins the Gashimov Memorial",
+        "ru": "Ханс Ниманн выиграл Мемориал Гашимова",
+        "hi": "हैंस नीमन ने गाशिमोव मेमोरियल जीता"
+      },
+      "summary": {
+        "pl": "Amerykanin zwyciężył w 12. Memoriale Wugara Gaszimowa w Szuszy w Azerbejdżanie. W części szybkiej nie przegrał partii i zdobył 7,5 z 10 punktów, a po blitzu miał łącznie 13 punktów. Drugi był Yagiz Kaan Erdogmus (11,5), trzeci Raunak Sadhwani (9,5).",
+        "en": "The American won the 12th Vugar Gashimov Memorial in Shusha, Azerbaijan. He went unbeaten in the rapid part with 7.5 out of 10 and had 13 points in total after the blitz. Yagiz Kaan Erdogmus was second (11.5) and Raunak Sadhwani third (9.5).",
+        "ru": "Американец победил в 12-м Мемориале Вугара Гашимова в Шуше (Азербайджан). В рапиде он не проиграл ни одной партии и набрал 7,5 из 10, а после блица у него было 13 очков. Вторым стал Ягыз Каан Эрдогмуш (11,5), третьим Раунак Садхвани (9,5).",
+        "hi": "अमेरिकी ग्रैंडमास्टर ने अज़रबैजान के शुशा में 12वाँ वुगार गाशिमोव मेमोरियल जीता। रैपिड में वे एक भी बाज़ी नहीं हारे और 10 में से 7.5 अंक बनाए, ब्लिट्ज़ के बाद उनके कुल 13 अंक थे। यागिज़ कान एर्दोगमुश दूसरे (11.5) और रौनक साधवानी तीसरे (9.5) रहे।"
+      },
+      "source": {
+        "name": "ChessBase",
+        "url": "https://en.chessbase.com/post/gashimov-memorial-2026-final"
+      }
+    },
+    {
+      "id": "oro-argentine-champion",
+      "date": "2026-12-11",
+      "category": "records",
+      "title": {
+        "pl": "13-letni Faustino Oro najmłodszym mistrzem Argentyny",
+        "en": "Faustino Oro, 13, is Argentina's youngest champion ever",
+        "ru": "13-летний Фаустино Оро стал самым юным чемпионом Аргентины",
+        "hi": "13 साल के फ़ॉस्टिनो ओरो अर्जेंटीना के सबसे युवा चैंपियन"
+      },
+      "summary": {
+        "pl": "Faustino Oro wygrał 101. mistrzostwa Argentyny w La Placie i jest najmłodszym mistrzem w historii kraju. Zdobył 9,5 punktu w 11 partiach, nie przegrał ani razu i zapewnił sobie tytuł rundę przed końcem. Zaczął od sześciu wygranych z rzędu.",
+        "en": "Faustino Oro won the 101st Argentine Championship in La Plata and is the youngest champion in the country's history. He scored 9.5 points from 11 games, did not lose once and secured the title with a round to spare. He started with six wins in a row.",
+        "ru": "Фаустино Оро выиграл 101-й чемпионат Аргентины в Ла-Плате и стал самым молодым чемпионом в истории страны. Он набрал 9,5 очка в 11 партиях, ни разу не проиграл и обеспечил себе титул за тур до конца. Начал он с шести побед подряд.",
+        "hi": "फ़ॉस्टिनो ओरो ने ला प्लाटा में 101वीं अर्जेंटीना चैंपियनशिप जीती और वे देश के इतिहास के सबसे कम उम्र के चैंपियन हैं। उन्होंने 11 बाज़ियों में 9.5 अंक बनाए, एक भी बाज़ी नहीं हारी और एक राउंड पहले ही ख़िताब पक्का कर लिया। शुरुआत उन्होंने लगातार छह जीत से की।"
+      },
+      "source": {
+        "name": "FIDE",
+        "url": "https://www.fide.com/faustino-oro-becomes-the-youngest-argentine-chess-champion-in-history/"
+      }
+    },
+    {
+      "id": "wc-early-finish",
+      "date": "2026-12-11",
+      "category": "curiosity",
+      "title": {
+        "pl": "Mecz o mistrzostwo świata skończył się przed czasem",
+        "en": "The world title match ended ahead of schedule",
+        "ru": "Матч за звание чемпиона мира закончился досрочно",
+        "hi": "विश्व चैंपियनशिप मैच समय से पहले ख़त्म हुआ"
+      },
+      "summary": {
+        "pl": "Mecz w Genewie zaplanowano na 14 partii, ale ostatnia nie była potrzebna. Javokhir Sindarov zapewnił sobie tytuł już po 13. partii. Poprzednio mecz o mistrzostwo świata skończył się przed czasem w 2021 roku w Dubaju, gdy Magnus Carlsen pokonał Jana Niepomniaszczija 7,5:3,5.",
+        "en": "The match in Geneva was planned for 14 games, but the last one was not needed. Javokhir Sindarov had the title in his hands after game 13. The last time a world title match ended early was in Dubai in 2021, when Magnus Carlsen beat Ian Nepomniachtchi 7.5 to 3.5.",
+        "ru": "Матч в Женеве был рассчитан на 14 партий, но последняя не понадобилась. Жавохир Синдаров обеспечил себе титул уже после 13-й партии. В прошлый раз матч за корону закончился досрочно в 2021 году в Дубае, когда Магнус Карлсен победил Яна Непомнящего 7,5:3,5.",
+        "hi": "जिनेवा का मैच 14 बाज़ियों का था, लेकिन आख़िरी बाज़ी की ज़रूरत ही नहीं पड़ी। जावोखिर सिंदारोव ने 13वीं बाज़ी के बाद ही ख़िताब पक्का कर लिया। इससे पहले विश्व चैंपियनशिप मैच 2021 में दुबई में समय से पहले ख़त्म हुआ था, जब मैग्नस कार्लसन ने यान नेपोम्नियाशी को 7.5-3.5 से हराया था।"
+      },
+      "source": {
+        "name": "ChessBase",
+        "url": "https://en.chessbase.com/post/world-championship-2026-13"
+      }
+    },
+    {
+      "id": "wc-sindarov-champion",
+      "date": "2026-12-10",
+      "category": "worldchampionship",
+      "important": true,
+      "title": {
+        "pl": "Javokhir Sindarov nowym mistrzem świata",
+        "en": "Javokhir Sindarov is the new world champion",
+        "ru": "Жавохир Синдаров стал новым чемпионом мира",
+        "hi": "जावोखिर सिंदारोव नए विश्व चैंपियन"
+      },
+      "summary": {
+        "pl": "21-letni Uzbek pokonał w Genewie broniącego tytułu Gukesha Dommaraju 7,5:5,5. Tytuł dał mu remis w 13. partii po 69 ruchach. Sindarov wygrał trzy partie (5., 6. i 12.), a przegrał jedną. Jest 19. mistrzem świata i drugim najmłodszym w historii po Gukeshu.",
+        "en": "The 21-year-old from Uzbekistan beat the defending champion Gukesh Dommaraju 7.5 to 5.5 in Geneva. A 69-move draw in game 13 gave him the title. Sindarov won three games (5, 6 and 12) and lost one. He is the 19th world champion and the second youngest in history after Gukesh.",
+        "ru": "21-летний шахматист из Узбекистана победил в Женеве действующего чемпиона Гукеша Доммараджу со счётом 7,5:5,5. Титул ему принесла ничья в 13-й партии на 69-м ходу. Синдаров выиграл три партии (5-ю, 6-ю и 12-ю) и проиграл одну. Он 19-й чемпион мира и второй по молодости в истории после Гукеша.",
+        "hi": "उज़्बेकिस्तान के 21 साल के खिलाड़ी ने जिनेवा में मौजूदा चैंपियन गुकेश डोम्माराजू को 7.5-5.5 से हराया। 13वीं बाज़ी में 69 चालों के बाद हुए ड्रॉ ने उन्हें ख़िताब दिला दिया। सिंदारोव ने तीन बाज़ियाँ जीतीं (5वीं, 6ठी और 12वीं) और एक हारी। वे 19वें विश्व चैंपियन हैं और गुकेश के बाद इतिहास के दूसरे सबसे युवा।"
+      },
+      "source": {
+        "name": "ChessBase",
+        "url": "https://en.chessbase.com/post/world-championship-2026-13"
+      }
+    },
+    {
+      "id": "european-rapid-blitz-960",
+      "date": "2026-12-09",
+      "category": "tournament",
+      "title": {
+        "pl": "Mistrzostwa Europy w Portugalii: Lazavik, Kollars i Navara",
+        "en": "European titles in Portugal go to Lazavik, Kollars and Navara",
+        "ru": "Чемпионаты Европы в Португалии: Лазавик, Колларс и Навара",
+        "hi": "पुर्तगाल में यूरोपीय ख़िताब: लाज़ाविक, कोलार्स और नवारा"
+      },
+      "summary": {
+        "pl": "W Portimão rozegrano mistrzostwa Europy w trzech odmianach. W szachach szybkich wygrał Denis Lazavik. W błyskawicznych tytuł zdobył Dmitrij Kollars, a w szachach Fischera David Navara, obaj dzięki lepszej punktacji pomocniczej. Navara zdobył 8 punktów w 9 partiach i nie przegrał żadnej.",
+        "en": "Portimão hosted the European championships in three formats. Denis Lazavik won the rapid. Dmitrij Kollars took the blitz title and David Navara the Fischer Random one, both on tiebreaks. Navara scored 8 points from 9 games without a loss.",
+        "ru": "В Портимане прошли чемпионаты Европы в трёх дисциплинах. В рапиде победил Денис Лазавик. В блице титул взял Дмитрий Колларс, а в шахматах Фишера Давид Навара, оба по дополнительным показателям. Навара набрал 8 очков в 9 партиях без поражений.",
+        "hi": "पोर्टिमाओ में तीन तरह की यूरोपीय चैंपियनशिप खेली गईं। रैपिड में डेनिस लाज़ाविक जीते। ब्लिट्ज़ का ख़िताब दिमित्री कोलार्स को और फ़िशर रैंडम का डेविड नवारा को मिला, दोनों को टाईब्रेक पर। नवारा ने 9 बाज़ियों में 8 अंक बनाए और एक भी नहीं हारे।"
+      },
+      "source": {
+        "name": "European Chess Union",
+        "url": "https://www.europechess.org/european-rapid-blitz-and-fischer-random-chess-champions-2026-crowned/"
+      }
+    },
+    {
+      "id": "gumularz-european-blitz-silver",
+      "date": "2026-12-08",
+      "category": "poland",
+      "title": {
+        "pl": "Szymon Gumularz wicemistrzem Europy w szachach błyskawicznych",
+        "en": "Poland's Szymon Gumularz takes European blitz silver",
+        "ru": "Поляк Шимон Гумуляж взял серебро чемпионата Европы по блицу",
+        "hi": "पोलैंड के शिमोन गुमुलाज़ को यूरोपीय ब्लिट्ज़ में रजत पदक"
+      },
+      "summary": {
+        "pl": "Polski arcymistrz zdobył w Portimão srebrny medal mistrzostw Europy. W 13 rundach zebrał 11 punktów, tyle samo co zwycięzca Dmitrij Kollars z Niemiec, i przegrał złoto tylko punktacją pomocniczą. Do turnieju zgłosiło się prawie 600 graczy.",
+        "en": "The Polish grandmaster won the silver medal at the European Blitz Championship in Portimão. He scored 11 points in 13 rounds, the same as the winner, Germany's Dmitrij Kollars, and missed gold only on tiebreaks. Almost 600 players entered the event.",
+        "ru": "Польский гроссмейстер завоевал в Портимане серебро чемпионата Европы по блицу. В 13 турах он набрал 11 очков, столько же, сколько победитель Дмитрий Колларс из Германии, и уступил золото только по дополнительным показателям. На турнир заявилось почти 600 участников.",
+        "hi": "पोलैंड के ग्रैंडमास्टर ने पोर्टिमाओ में यूरोपीय ब्लिट्ज़ चैंपियनशिप का रजत पदक जीता। 13 राउंड में उन्होंने 11 अंक बनाए, उतने ही जितने विजेता जर्मनी के दिमित्री कोलार्स ने, और स्वर्ण सिर्फ़ टाईब्रेक पर हाथ से गया। इस टूर्नामेंट में लगभग 600 खिलाड़ियों ने नाम दर्ज कराया था।"
+      },
+      "source": {
+        "name": "Polski Związek Szachowy",
+        "url": "https://pzszach.pl/2026/12/08/gumularz-srebrnym-medalista-me-w-szachach-blyskawicznych/"
+      }
+    },
+    {
+      "id": "wc-game-12",
+      "date": "2026-12-08",
+      "category": "worldchampionship",
+      "title": {
+        "pl": "12. partia: Sindarov wygrywa w dniu urodzin",
+        "en": "Game 12: Sindarov wins on his birthday",
+        "ru": "12-я партия: Синдаров побеждает в день рождения",
+        "hi": "12वीं बाज़ी: सिंदारोव की जन्मदिन पर जीत"
+      },
+      "summary": {
+        "pl": "W dniu 21. urodzin Javokhir Sindarov wygrał czarnymi 12. partię meczu o mistrzostwo świata. Zagrał obronę rosyjską, poświęcił hetmana i zwyciężył w 33 ruchach. Prowadził już 7:5 i do tytułu brakowało mu tylko remisu.",
+        "en": "On his 21st birthday Javokhir Sindarov won game 12 of the world title match with Black. He played the Petrov Defence, sacrificed his queen and won in 33 moves. That made it 7 to 5, and he needed only a draw for the title.",
+        "ru": "В день своего 21-летия Жавохир Синдаров выиграл чёрными 12-ю партию матча за звание чемпиона мира. Он разыграл русскую партию, пожертвовал ферзя и победил на 33-м ходу. Счёт стал 7:5, и до титула ему оставалась одна ничья.",
+        "hi": "अपने 21वें जन्मदिन पर जावोखिर सिंदारोव ने विश्व चैंपियनशिप मैच की 12वीं बाज़ी काले मोहरों से जीती। उन्होंने पेत्रोव डिफ़ेंस खेला, अपना वज़ीर क़ुर्बान किया और 33 चालों में जीत गए। स्कोर 7-5 हो गया और ख़िताब के लिए उन्हें बस एक ड्रॉ चाहिए था।"
+      },
+      "source": {
+        "name": "FIDE",
+        "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-12-sindarov-scores-crucial-birthday-victory/"
+      },
+      "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nf6"
+      ],
+      "caption": {
+        "pl": "Debiut tej partii: obrona rosyjska.",
+        "en": "The opening of this game: the Petrov Defence.",
+        "ru": "Дебют этой партии: русская партия.",
+        "hi": "इस बाज़ी की ओपनिंग: पेत्रोव डिफ़ेंस।"
+      }
+    },
+    {
+      "id": "wc-game-11",
+      "date": "2026-12-07",
+      "category": "worldchampionship",
+      "title": {
+        "pl": "11. partia: pierwsza wygrana Gukesha",
+        "en": "Game 11: Gukesh scores his first win",
+        "ru": "11-я партия: первая победа Гукеша",
+        "hi": "11वीं बाज़ी: गुकेश की पहली जीत"
+      },
+      "summary": {
+        "pl": "Gukesh Dommaraju wygrał czarnymi 11. partię meczu w Genewie. Była to jego pierwsza wygrana w tym meczu. Rozstrzygnęła ją końcówka wieżowa, a partia trwała 68 ruchów.",
+        "en": "Gukesh Dommaraju won game 11 of the match in Geneva with Black. It was his first win of the match. A rook endgame decided it, and the game lasted 68 moves.",
+        "ru": "Гукеш Доммараджу выиграл чёрными 11-ю партию матча в Женеве. Это была его первая победа в матче. Всё решилось в ладейном эндшпиле, партия продолжалась 68 ходов.",
+        "hi": "गुकेश डोम्माराजू ने जिनेवा में मैच की 11वीं बाज़ी काले मोहरों से जीती। इस मैच में यह उनकी पहली जीत थी। फ़ैसला हाथी के एंडगेम में हुआ और बाज़ी 68 चालों तक चली।"
+      },
+      "source": {
+        "name": "FIDE",
+        "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-11-gukesh-grinds-out-his-first-win-in-the-match/"
+      }
+    },
+    {
+      "id": "london-classic-abdusattorov",
+      "date": "2026-12-04",
+      "category": "tournament",
+      "title": {
+        "pl": "Abdusattorov znów wygrywa London Chess Classic",
+        "en": "Abdusattorov wins the London Chess Classic again",
+        "ru": "Абдусатторов снова выиграл London Chess Classic",
+        "hi": "अब्दुसत्तोरोव ने फिर जीता लंदन चेस क्लासिक"
+      },
+      "summary": {
+        "pl": "Nodirbek Abdusattorov obronił tytuł w londyńskim turnieju. Zdobył 7 punktów w 9 partiach. Drugi był Ihor Samunenkov z 6 punktami, a trzeci Levon Aronian z 5,5.",
+        "en": "Nodirbek Abdusattorov defended his title in London. He scored 7 points from 9 games. Ihor Samunenkov was second with 6 points and Levon Aronian third with 5.5.",
+        "ru": "Нодирбек Абдусатторов защитил титул на лондонском турнире. Он набрал 7 очков из 9. Вторым стал Игорь Самуненков с 6 очками, третьим Левон Аронян с 5,5.",
+        "hi": "नोदिरबेक अब्दुसत्तोरोव ने लंदन में अपना ख़िताब बचा लिया। उन्होंने 9 में से 7 अंक बनाए। इहोर सामुनेनकोव 6 अंकों के साथ दूसरे और लेवोन अरोनियन 5.5 अंकों के साथ तीसरे रहे।"
+      },
+      "source": {
+        "name": "ChessBase",
+        "url": "https://en.chessbase.com/post/london-chess-classic-2026-9"
+      }
+    },
+    {
+      "id": "fide-december-ratings",
+      "date": "2026-12-01",
+      "category": "people",
+      "title": {
+        "pl": "Ranking FIDE na grudzień: Carlsen traci 19 punktów",
+        "en": "December FIDE ratings: Carlsen drops 19 points",
+        "ru": "Рейтинг ФИДЕ на декабрь: Карлсен потерял 19 пунктов",
+        "hi": "दिसंबर की फ़िडे रेटिंग: कार्लसन के 19 अंक घटे"
+      },
+      "summary": {
+        "pl": "Magnus Carlsen nadal prowadzi, ale z rankingiem 2804, najniższym od listopada 2010 roku. Na drugie miejsce wrócił Fabiano Caruana (2792), tyle samo ma Hikaru Nakamura. Javokhir Sindarov jest czwarty (2782), a Wei Yi piąty (2758). Carlsen stracił punkty w Budapeszcie, w turnieju Total Chess.",
+        "en": "Magnus Carlsen is still number one, but at 2804, his lowest rating since November 2010. Fabiano Caruana is back in second place (2792), level with Hikaru Nakamura. Javokhir Sindarov is fourth (2782) and Wei Yi fifth (2758). Carlsen lost his points at the Total Chess event in Budapest.",
+        "ru": "Магнус Карлсен по-прежнему первый, но с рейтингом 2804, самым низким для него с ноября 2010 года. На второе место вернулся Фабиано Каруана (2792), столько же у Хикару Накамуры. Жавохир Синдаров четвёртый (2782), Вэй И пятый (2758). Карлсен потерял пункты в Будапеште, на турнире Total Chess.",
+        "hi": "मैग्नस कार्लसन अब भी पहले नंबर पर हैं, लेकिन 2804 की रेटिंग के साथ, जो नवंबर 2010 के बाद उनकी सबसे कम रेटिंग है। फैबियानो कारुआना दूसरे नंबर पर लौट आए हैं (2792), हिकारू नाकामुरा की रेटिंग भी इतनी ही है। जावोखिर सिंदारोव चौथे हैं (2782) और वेई यी पाँचवें (2758)। कार्लसन के अंक बुडापेस्ट के टोटल चेस टूर्नामेंट में घटे।"
+      },
+      "source": {
+        "name": "FIDE",
+        "url": "https://www.fide.com/fide-december-2026-rating-list-published/"
+      }
+    },
+    {
+      "id": "world-junior-vaz",
+      "date": "2026-11-28",
+      "category": "records",
+      "title": {
+        "pl": "15-letni Ethan Vaz najmłodszym mistrzem świata juniorów",
+        "en": "Ethan Vaz, 15, is the youngest World Junior Champion",
+        "ru": "15-летний Итан Ваз стал самым юным чемпионом мира среди юниоров",
+        "hi": "15 साल के ईथन वाज़ सबसे युवा विश्व जूनियर चैंपियन"
+      },
+      "summary": {
+        "pl": "Ethan Vaz z Indii wygrał w Caracas mistrzostwa świata do lat 20 z wynikiem 9 z 11. Ma 15 lat i żaden mistrz świata juniorów nie był młodszy. Wśród juniorek zwyciężyła jego rodaczka Savitha Shri (9,5 z 11), więc oba tytuły pojechały do Indii.",
+        "en": "Ethan Vaz of India won the World Junior (under 20) Championship in Caracas with 9 out of 11. He is 15, and no World Junior Champion has been younger. His compatriot Savitha Shri won the girls' event (9.5 out of 11), so both titles went to India.",
+        "ru": "Итан Ваз из Индии выиграл в Каракасе чемпионат мира до 20 лет с результатом 9 из 11. Ему 15 лет, и моложе чемпионов мира среди юниоров ещё не было. Среди девушек победила его соотечественница Савита Шри (9,5 из 11), так что оба титула уехали в Индию.",
+        "hi": "भारत के ईथन वाज़ ने काराकास में 11 में से 9 अंक लेकर विश्व जूनियर (अंडर-20) चैंपियनशिप जीती। वे 15 साल के हैं और उनसे कम उम्र का विश्व जूनियर चैंपियन पहले कभी नहीं हुआ। लड़कियों के वर्ग में भारत की ही सविता श्री जीतीं (11 में से 9.5), यानी दोनों ख़िताब भारत आए।"
+      },
+      "source": {
+        "name": "ChessBase India",
+        "url": "https://chessbase.in/news/ethan-vaz-and-savitha-shri-win-historic-double-gold-at-world-junior-championship-2026"
+      }
+    },
+    {
+      "id": "total-chess-firouzja",
+      "date": "2026-11-20",
+      "category": "tournament",
+      "title": {
+        "pl": "Alireza Firouzja wygrywa pierwszy turniej Total Chess",
+        "en": "Alireza Firouzja wins the first Total Chess event",
+        "ru": "Алиреза Фируджа выиграл первый турнир Total Chess",
+        "hi": "अलीरेज़ा फ़िरूज़ा ने पहला टोटल चेस टूर्नामेंट जीता"
+      },
+      "summary": {
+        "pl": "W Budapeszcie rozegrano próbny turniej nowego cyklu Total Chess, w którym gra się partie o różnych tempach. W finale Firouzja zremisował czarnymi partię armagedon z Anishem Girim, a remis dawał mu zwycięstwo. Trzeci był Fabiano Caruana, a czwarty Maxime Vachier-Lagrave.",
+        "en": "Budapest hosted the pilot event of the new Total Chess tour, where games are played at several time controls. In the final Firouzja drew the Armageddon game with Black against Anish Giri, and a draw was enough for him to win. Fabiano Caruana finished third and Maxime Vachier-Lagrave fourth.",
+        "ru": "В Будапеште прошёл пробный турнир новой серии Total Chess, где играют партии с разным контролем времени. В финале Фируджа сделал чёрными ничью в армагеддоне с Анишем Гири, а ничья приносила ему победу. Третьим стал Фабиано Каруана, четвёртым Максим Вашье-Лаграв.",
+        "hi": "बुडापेस्ट में नई टोटल चेस सीरीज़ का पायलट टूर्नामेंट खेला गया, जिसमें अलग-अलग टाइम कंट्रोल की बाज़ियाँ होती हैं। फ़ाइनल में फ़िरूज़ा ने अनीश गिरी के ख़िलाफ़ काले मोहरों से आर्मागेडन बाज़ी ड्रॉ की, और ड्रॉ ही उनकी जीत के लिए काफ़ी था। फैबियानो कारुआना तीसरे और मैक्सिम वाशिए-लाग्राव चौथे रहे।"
+      },
+      "source": {
+        "name": "ChessBase",
+        "url": "https://en.chessbase.com/post/total-chess-budapest-2026-ko-4"
+      }
+    }
+  ]
+}
