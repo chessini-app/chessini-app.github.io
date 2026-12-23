@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-22T22:35:51Z",
+  "updated": "2026-12-23T06:39:08Z",
   "items": [
     {
       "id": "wrb-istanbul-preview",
@@ -22,6 +22,27 @@
       "source": {
         "name": "FIDE",
         "url": "https://www.fide.com/istanbul-prepares-for-a-spectacular-end-to-the-chess-year/"
+      }
+    },
+    {
+      "id": "speed-chess-2026-semifinals",
+      "date": "2026-12-21",
+      "category": "online",
+      "title": {
+        "pl": "Speed Chess Championship: Nihal Sarin wyeliminował Nakamurę",
+        "en": "Speed Chess Championship: Nihal Sarin knocks out Nakamura",
+        "ru": "Speed Chess Championship: Нихал Сарин выбил Накамуру",
+        "hi": "स्पीड चेस चैंपियनशिप: निहाल सरीन ने नाकामुरा को बाहर किया"
+      },
+      "summary": {
+        "pl": "Hikaru Nakamura, pięciokrotny zwycięzca tych internetowych mistrzostw, przegrał w ćwierćfinale z Nihalem Sarinem 9,5:11,5. Pierwszy raz zabraknie go w półfinale. Mistrz świata Javokhir Sindarov pokonał Alirezę Firouzję 14:8. W dniach 5–7 lutego w Londynie Carlsen zagra z Nihalem, a Sindarov z Denisem Lazavikiem.",
+        "en": "Hikaru Nakamura, a five-time winner of this online championship, lost his quarterfinal to Nihal Sarin 9.5 to 11.5. It is the first time he will miss the semifinals. World champion Javokhir Sindarov beat Alireza Firouzja 14 to 8. In London on 5-7 February Carlsen meets Nihal and Sindarov meets Denis Lazavik.",
+        "ru": "Хикару Накамура, пятикратный победитель этого онлайн-чемпионата, проиграл в четвертьфинале Нихалу Сарину 9,5:11,5. Он впервые не сыграет в полуфинале. Чемпион мира Жавохир Синдаров победил Алирезу Фируджу 14:8. С 5 по 7 февраля в Лондоне Карлсен сыграет с Нихалом, а Синдаров с Денисом Лазавиком.",
+        "hi": "इस ऑनलाइन चैंपियनशिप के पाँच बार के विजेता हिकारु नाकामुरा क्वार्टर फ़ाइनल में निहाल सरीन से 9.5-11.5 से हार गए। वे पहली बार सेमीफ़ाइनल में नहीं होंगे। विश्व चैंपियन जावोखिर सिंदारोव ने अलीरेज़ा फ़िरूज़ा को 14-8 से हराया। 5 से 7 फ़रवरी तक लंदन में कार्लसन निहाल से और सिंदारोव डेनिस लाज़ाविक से खेलेंगे।"
+      },
+      "source": {
+        "name": "ChessBase",
+        "url": "https://en.chessbase.com/post/speed-chess-ch-2026-qf-underdogs"
       }
     },
     {
