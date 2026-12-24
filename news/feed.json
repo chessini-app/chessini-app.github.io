@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-23T06:39:08Z",
+  "updated": "2026-12-24T06:40:17Z",
   "items": [
     {
       "id": "wrb-istanbul-preview",
@@ -64,6 +64,48 @@
       "source": {
         "name": "ChessBase",
         "url": "https://en.chessbase.com/post/gashimov-memorial-2026-final"
+      }
+    },
+    {
+      "id": "szmetan-giardelli-tari",
+      "date": "2026-12-21",
+      "category": "tournament",
+      "title": {
+        "pl": "Aryan Tari wygrywa w Buenos Aires, 13-letni Oro tuż za nim",
+        "en": "Aryan Tari wins in Buenos Aires, 13-year-old Oro right behind",
+        "ru": "Арьян Тари выиграл в Буэнос-Айресе, 13-летний Оро рядом",
+        "hi": "आर्यन तारी ब्यूनस आयर्स में जीते, 13 साल के ओरो ठीक पीछे"
+      },
+      "summary": {
+        "pl": "Norweg Aryan Tari drugi rok z rzędu wygrał turniej Szmetan-Giardelli w Buenos Aires. Zdobył 6,5 punktu w 9 partiach. Pół punktu za nim skończyli 13-letni Faustino Oro i 59-letni Julio Granda z Peru. Żaden z tej trójki nie przegrał ani jednej partii.",
+        "en": "Norway's Aryan Tari won the Szmetan-Giardelli tournament in Buenos Aires for the second year in a row, scoring 6.5 points in 9 games. Half a point behind him were 13-year-old Faustino Oro and 59-year-old Julio Granda of Peru. None of the three lost a single game.",
+        "ru": "Норвежец Арьян Тари второй год подряд выиграл турнир Шметан-Джарделли в Буэнос-Айресе: 6,5 очка в 9 партиях. На пол-очка отстали 13-летний Фаустино Оро и 59-летний Хулио Гранда из Перу. Никто из этой тройки не проиграл ни одной партии.",
+        "hi": "नॉर्वे के आर्यन तारी ने लगातार दूसरे साल ब्यूनस आयर्स का श्मेतान-जार्देली टूर्नामेंट जीता। उन्होंने 9 बाज़ियों में 6.5 अंक बनाए। 13 साल के फ़ॉस्टिनो ओरो और पेरू के 59 साल के जूलियो ग्रांडा उनसे आधा अंक पीछे रहे। तीनों में से कोई एक भी बाज़ी नहीं हारा।"
+      },
+      "source": {
+        "name": "ChessBase",
+        "url": "https://en.chessbase.com/post/szmetan-giardelli-masters-2026-report"
+      }
+    },
+    {
+      "id": "india-schools-1909-players",
+      "date": "2026-12-20",
+      "category": "curiosity",
+      "title": {
+        "pl": "1909 młodych szachistów na jednych mistrzostwach w Indiach",
+        "en": "1,909 young players at one championship in India",
+        "ru": "1909 юных шахматистов на одном чемпионате в Индии",
+        "hi": "भारत की एक ही चैंपियनशिप में 1,909 युवा खिलाड़ी"
+      },
+      "summary": {
+        "pl": "W szkolnych mistrzostwach Indii w Ahmadabadzie zagrało 1909 dzieci i nastolatków. Rywalizowali w 12 grupach, od „do 7 lat” po „do 17 lat”. Najmłodsza uczestniczka miała trzy i pół roku. Pritika Nandi wygrała grupę dziewcząt do 9 lat z kompletem 9 punktów w 9 partiach.",
+        "en": "India's National Schools Championship in Ahmedabad brought together 1,909 children and teenagers. They played in 12 sections, from Under-7 to Under-17. The youngest player was three and a half years old. Pritika Nandi won the Under-9 Girls section with a perfect 9 out of 9.",
+        "ru": "В школьном чемпионате Индии в Ахмадабаде сыграли 1909 детей и подростков. Они соревновались в 12 группах, от «до 7 лет» до «до 17 лет». Самой младшей участнице было три с половиной года. Притика Нанди выиграла группу девочек до 9 лет, набрав 9 очков из 9.",
+        "hi": "अहमदाबाद में हुई नेशनल स्कूल्स चैंपियनशिप में 1,909 बच्चों और किशोरों ने हिस्सा लिया। मुकाबले अंडर-7 से अंडर-17 तक 12 वर्गों में हुए। सबसे छोटी खिलाड़ी सिर्फ़ साढ़े तीन साल की थी। प्रितिका नंदी ने अंडर-9 बालिका वर्ग 9 में से पूरे 9 अंकों के साथ जीता।"
+      },
+      "source": {
+        "name": "ChessBase India",
+        "url": "https://chessbase.in/news/15th-national-schools-chess-championship-2026"
       }
     },
     {
