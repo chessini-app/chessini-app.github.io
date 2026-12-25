@@ -19,13 +19,13 @@
 
 <main class="doc">
   <h1>Chessini Privacy Policy</h1>
-  <p class="date">Effective 23 November 2026</p>
+  <p class="date">Effective 23 November 2026, last changed 25 December 2026</p>
 
   <div class="summary">
     <strong>In short</strong>
     <ul>
       <li>There is no account: we never ask for your name, e-mail or phone number.</li>
-      <li>Your nickname, rating and progress are stored only on your phone. We don't send them anywhere.</li>
+      <li>Your nickname, rating and progress are stored on your phone. The exception: if you choose to join the weekly ranking, other players see your nickname, avatar and points in it (section 4).</li>
       <li>The free version shows Google AdMob ads. Google collects some device data for this — see below.</li>
       <li>We don't sell any data.</li>
     </ul>
@@ -41,12 +41,14 @@
     <li>your rating, experience points, level, streak and achievements,</li>
     <li>the history of solved puzzles and the puzzles you saved,</li>
     <li>games played against the bot and their reviews,</li>
+    <li>games you paste, open from a file or share from another app (with the players' nicknames) and their reviews,</li>
+    <li>games for your twin (against the bot, pasted, or fetched from Lichess or Chess.com by your nickname), that nickname and what was learned from the games; the "Forget my games" button deletes them,</li>
     <li>your notes and saved tournaments,</li>
     <li>keys, the daily reward calendar and the 24 h Premium reward,</li>
     <li>a photo you choose as your avatar (stored in the app as a small, cropped image),</li>
     <li>your settings (theme, board, pieces, avatar, sounds) and active promo codes.</li>
   </ul>
-  <p>This data never leaves your phone — we have no access to it and store it on no server. You delete it by uninstalling the app or clearing its data in Android settings. Promo codes are checked inside the app, without contacting any server of ours.</p>
+  <p>This data never leaves your phone (except the referral code and the weekly ranking, which you join yourself, and the damage ranking during events, see section 4) — we have no access to it and store it on no server. You delete it by uninstalling the app or clearing its data in Android settings. Promo codes are checked inside the app, without contacting any server of ours.</p>
 
   <h2>3. Advertising (Google AdMob)</h2>
   <p>The free version of Chessini shows ads served by Google AdMob (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland), which acts as an independent data controller. To show ads, measure them and prevent fraud, Google may collect:</p>
@@ -60,30 +62,42 @@
   <p>More: <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.</p>
   <p>The legal basis for personalised ads is your consent (Art. 6(1)(a) GDPR); for non-personalised ads, our legitimate interest in funding the free version of the app (Art. 6(1)(f) GDPR).</p>
 
-  <h2>4. Premium and payments</h2>
+  <h2>4. Recommending the app to friends and the weekly ranking</h2>
+  <h3>Recommending the app to friends</h3>
+  <p>When you recommend Chessini with the "Recommend to a friend" button, the Google Play link contains a random referral code (8 characters) tied only to the app on your phone. When a friend installs the app from that link, Google Play passes the code to their app, which reports the install once to our database on Google Firebase (Cloud Firestore). You get a key in the app for every reported install.</p>
+  <p>We store only the referral code and a one-way hash (SHA-256) of the identifier Android gives the app on that device. The hash cannot be turned back into the identifier, a name, an email address, a phone number or contacts. It only makes sure that one install counts once and that nobody can recommend the app to themselves. Requests to the database are confirmed by Firebase App Check (Google Play Integrity), which checks that they come from the real Chessini app from Google Play. Firebase processes the IP address and device information for this under the <a href="https://firebase.google.com/support/privacy">Firebase privacy policy</a>.</p>
+  <p>The legal basis is our legitimate interest in giving rewards for recommendations and preventing abuse (Art. 6(1)(f) GDPR). We keep the data while the referral programme runs. If you never recommend the app and did not install it from someone's link, nothing is sent. You can ask us by email to delete an entry.</p>
+  <h3>Weekly ranking</h3>
+  <p>The ranking is voluntary: until you tap "Join the ranking" we send nothing about you. After you join, we store in Google Firebase (Cloud Firestore), for every week and mode: your nickname, the avatar you chose, your number of points and the moment you reached them. Other players see this data. Your own photo used as an avatar is never sent (others then see an ordinary chess avatar). If a nickname contains a swear word, "Player" with a number is shown instead.</p>
+  <p>We also store a one-way hash (SHA-256) of the identifier Android gives the app on that device, so that one phone has one place in the ranking and nobody can change someone else's result. When you report an offensive nickname, we store that nickname and the reporter's hash. Requests are confirmed by Firebase App Check, as with recommendations.</p>
+  <p>The legal basis is the performance of a contract, that is running the ranking you join (Art. 6(1)(b) GDPR), and for preventing cheating and handling reports our legitimate interest (Art. 6(1)(f) GDPR). We keep the entries while you are in the ranking. You can delete them at any time: <em>Weekly ranking → "?" → Leave the ranking</em>. Uninstalling the app alone does not delete them; you can then write to us and give your nickname.</p>
+  <h3>Damage ranking during events</h3>
+  <p>During some events in the app (e.g. at Easter) there is a separate ranking, also voluntary, of the players who dealt the most damage to the boss. Until you join it yourself, we send nothing. After you join, we store for that event the same data as in the weekly ranking, only with your total damage instead of puzzle points. The same rules and legal bases apply. You delete the entry with <em>Leave the ranking</em> under the list of players, and once the event is over by asking us by email.</p>
+
+  <h2>5. Premium and payments</h2>
   <p>Premium payments are handled by Google Play. We never see your card number or other payment details — the app only receives confirmation from Google Play whether Premium is active. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> for how purchase data is processed.</p>
 
-  <h2>5. App permissions</h2>
-  <p>The app needs internet access to show ads and to handle purchases in Google Play. It does not use GPS location, contacts, camera or microphone.</p>
+  <h2>6. App permissions</h2>
+  <p>The app needs internet access to show ads, to handle purchases in Google Play to count recommendations to friends and to run the rankings. When you paste a link to a Lichess game, the app fetches its moves from the lichess.org server: it sends only the game number from that link, and the server, as with any web page, sees the IP address. When you enter a Lichess or Chess.com nickname on the "Your twin" screen, the app sends that nickname to lichess.org or api.chess.com and fetches your public games. Games are reviewed entirely on your phone. It does not use GPS location, contacts, camera or microphone.</p>
   <p>The app has no access to your gallery. If you want your own photo as the avatar, you pick it in Android's system photo picker, and the app receives only that one photo. The cropped avatar stays on your phone and is never uploaded.</p>
-  <p>Notifications: once a day, at 19:00, the app may remind you about your day streak if you have not played yet that day. The reminder is set on the phone itself (no server) and sends no data. On Android 13 and newer the app asks for permission to show notifications. You can turn it off in <em>Profile → Settings → Streak reminder</em> or in Android settings.</p>
+  <p>Notifications: once a day, at 19:00, the app may remind you about your day streak if you have not played yet that day. The reminder is set on the phone itself (no server) and sends no data. On Android 13 and newer the app asks for permission to show notifications. If you are in the weekly ranking, the phone also reminds you once a week that 24 hours are left. You can turn both reminders off in <em>Profile → Settings</em> or in Android settings.</p>
 
-  <h2>6. Children</h2>
+  <h2>7. Children</h2>
   <p>Chessini is not directed at children under 13, and we do not knowingly collect their data.</p>
 
-  <h2>7. Transfers outside Europe</h2>
+  <h2>8. Transfers outside Europe</h2>
   <p>Google may process advertising data outside the European Economic Area using safeguards required by EU law (e.g. Standard Contractual Clauses or the EU-U.S. Data Privacy Framework).</p>
 
-  <h2>8. Your rights</h2>
-  <p>Under the GDPR you have the right to access, rectify and erase your data, to restrict or object to processing, to data portability, and to withdraw consent at any time (without affecting earlier processing). Because we keep none of your data on a server, you exercise most of these rights yourself — on your phone or in Google's ad settings. If you need help, contact us. You may also lodge a complaint with a supervisory authority; in Poland this is the President of the Personal Data Protection Office (<a href="https://uodo.gov.pl">uodo.gov.pl</a>).</p>
+  <h2>9. Your rights</h2>
+  <p>Under the GDPR you have the right to access, rectify and erase your data, to restrict or object to processing, to data portability, and to withdraw consent at any time (without affecting earlier processing). Because, apart from recommendations and the rankings (section 4), we keep none of your data on a server, you exercise most of these rights yourself — on your phone or in Google's ad settings. If you need help, contact us. You may also lodge a complaint with a supervisory authority; in Poland this is the President of the Personal Data Protection Office (<a href="https://uodo.gov.pl">uodo.gov.pl</a>).</p>
 
-  <h2>9. This website</h2>
+  <h2>10. This website</h2>
   <p>This website uses no cookies and no analytics. It is hosted on GitHub Pages (GitHub, Inc.), which — like any server — may technically log visitors' IP addresses for security. Details: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>.</p>
 
-  <h2>10. Changes</h2>
+  <h2>11. Changes</h2>
   <p>If we change how the app handles data (e.g. by adding user accounts), we will update this policy and the date above, and announce important changes in the app.</p>
 
-  <h2>11. Contact</h2>
+  <h2>12. Contact</h2>
   <p>Privacy questions: <a href="mailto:chessini.support@gmail.com">chessini.support@gmail.com</a>.</p>
 </main>
 

@@ -19,13 +19,13 @@
 
 <main class="doc">
   <h1>Polityka prywatności aplikacji Chessini</h1>
-  <p class="date">Obowiązuje od 23 listopada 2026 r.</p>
+  <p class="date">Obowiązuje od 23 listopada 2026 r., ostatnia zmiana 25 grudnia 2026 r.</p>
 
   <div class="summary">
     <strong>W skrócie</strong>
     <ul>
       <li>Nie zakładasz konta i nie podajesz nam imienia, e-maila ani numeru telefonu.</li>
-      <li>Twój nick, ranking i postępy są zapisane tylko w Twoim telefonie. Nie wysyłamy ich nigdzie.</li>
+      <li>Twój nick, rating i postępy są zapisane w Twoim telefonie. Wyjątek: jeśli sam dołączysz do rankingu tygodnia, inni gracze zobaczą Twój nick, awatar i punkty z tego rankingu (punkt 4).</li>
       <li>W darmowej wersji wyświetlamy reklamy Google AdMob. Google zbiera przy tym pewne dane o urządzeniu — opisujemy to niżej.</li>
       <li>Nie sprzedajemy żadnych danych.</li>
     </ul>
@@ -38,15 +38,17 @@
   <p>Aby aplikacja działała, zapisuje w pamięci Twojego urządzenia:</p>
   <ul>
     <li>nick, który sam wybierasz (może być zmyślony),</li>
-    <li>ranking, punkty doświadczenia, poziom, serię dni i osiągnięcia,</li>
+    <li>rating, punkty doświadczenia, poziom, serię dni i osiągnięcia,</li>
     <li>historię rozwiązanych zadań i zadania zapisane przez Ciebie,</li>
     <li>partie rozegrane z botem i ich analizy,</li>
+    <li>partie, które sam wkleisz, wczytasz z pliku lub udostępnisz z innej aplikacji (razem z nickami graczy), i ich analizy,</li>
+    <li>partie dla Twojego bliźniaka (z botem, wklejone oraz pobrane z Lichess lub Chess.com po podaniu nicku), sam ten nick oraz wnioski z tych partii; usuwa je przycisk „Zapomnij moje partie”,</li>
     <li>Twoje notatki i zapisane turnieje,</li>
     <li>klucze, kalendarz codziennych nagród i nagrodę 24 h Premium,</li>
     <li>zdjęcie, które sam wybierzesz jako awatar (zapisane w aplikacji jako mały, przycięty obrazek),</li>
     <li>ustawienia (motyw, szachownica, figury, awatar, dźwięki) oraz informacje o aktywnych kodach promocyjnych.</li>
   </ul>
-  <p>Te dane nie opuszczają Twojego telefonu — nie mamy do nich dostępu i nie przechowujemy ich na żadnym serwerze. Usuniesz je, odinstalowując aplikację lub czyszcząc jej dane w ustawieniach Androida. Kody promocyjne są sprawdzane w samej aplikacji, bez łączenia się z naszym serwerem.</p>
+  <p>Te dane nie opuszczają Twojego telefonu (wyjątkami są kod polecenia i ranking tygodnia, do którego dołączasz sam, oraz ranking obrażeń w czasie wydarzeń, patrz punkt 4) — nie mamy do nich dostępu i nie przechowujemy ich na żadnym serwerze. Usuniesz je, odinstalowując aplikację lub czyszcząc jej dane w ustawieniach Androida. Kody promocyjne są sprawdzane w samej aplikacji, bez łączenia się z naszym serwerem.</p>
 
   <h2>3. Reklamy (Google AdMob)</h2>
   <p>Darmowa wersja Chessini wyświetla reklamy dostarczane przez Google AdMob (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irlandia). Google działa w tym zakresie jako niezależny administrator danych. Aby wyświetlać reklamy, mierzyć ich skuteczność i zapobiegać nadużyciom, Google może zbierać:</p>
@@ -60,30 +62,42 @@
   <p>Więcej informacji: <a href="https://policies.google.com/privacy?hl=pl">Polityka prywatności Google</a> oraz <a href="https://policies.google.com/technologies/partner-sites?hl=pl">Jak Google wykorzystuje informacje z aplikacji partnerów</a>.</p>
   <p>Podstawą prawną reklam spersonalizowanych jest Twoja zgoda (art. 6 ust. 1 lit. a RODO), a reklam niespersonalizowanych — nasz prawnie uzasadniony interes polegający na finansowaniu darmowej wersji aplikacji (art. 6 ust. 1 lit. f RODO).</p>
 
-  <h2>4. Premium i płatności</h2>
+  <h2>4. Polecenia znajomym i ranking tygodnia</h2>
+  <h3>Polecenia znajomym</h3>
+  <p>Gdy polecasz Chessini przyciskiem „Poleć znajomemu”, link do Google Play zawiera losowy kod polecenia (8 znaków), przypisany tylko do aplikacji w Twoim telefonie. Gdy znajomy zainstaluje aplikację z tego linku, Google Play przekazuje ten kod jego aplikacji, a ona raz zgłasza instalację do naszej bazy w usłudze Google Firebase (Cloud Firestore). Za każdą zgłoszoną instalację dostajesz w aplikacji klucz.</p>
+  <p>Zapisujemy wyłącznie: kod polecenia oraz jednokierunkowy skrót (hash SHA-256) identyfikatora, który Android nadaje aplikacji na danym urządzeniu. Ze skrótu nie da się odczytać identyfikatora, imienia, adresu e-mail, numeru telefonu ani kontaktów. Skrót służy tylko temu, żeby jedna instalacja liczyła się raz i żeby nie dało się polecić aplikacji samemu sobie. Zapytania do bazy są potwierdzane przez Firebase App Check (Google Play Integrity), który sprawdza, że pochodzą z prawdziwej aplikacji Chessini z Google Play. Firebase przetwarza przy tym adres IP i informacje o urządzeniu na zasadach <a href="https://firebase.google.com/support/privacy">polityki prywatności Firebase</a>.</p>
+  <p>Podstawą prawną jest nasz prawnie uzasadniony interes: przyznawanie nagród za polecenia i zapobieganie nadużyciom (art. 6 ust. 1 lit. f RODO). Dane trzymamy, dopóki program poleceń działa. Jeśli nie polecasz aplikacji i nie zainstalowałeś jej z cudzego linku, nic nie jest wysyłane. Usunięcie wpisu możesz zlecić mailowo.</p>
+  <h3>Ranking tygodnia</h3>
+  <p>Ranking jest dobrowolny: dopóki nie dotkniesz „Dołącz do rankingu”, nie wysyłamy nic na Twój temat. Po dołączeniu zapisujemy w bazie Google Firebase (Cloud Firestore) dla każdego tygodnia i trybu: Twój nick, wybrany awatar, liczbę punktów i chwilę ich zdobycia. Te dane widzą inni gracze. Własne zdjęcie z awatara nigdy nie jest wysyłane (inni widzą wtedy zwykły awatar szachowy). Jeśli nick zawiera wulgaryzm, zamiast niego pokazujemy „Gracz” z numerem.</p>
+  <p>Zapisujemy też jednokierunkowy skrót (SHA-256) identyfikatora, który Android nadaje aplikacji na danym urządzeniu. Służy temu, żeby jeden telefon miał jedno miejsce w rankingu i żeby nikt nie mógł zmienić cudzego wyniku. Gdy zgłosisz obraźliwy nick, zapisujemy ten nick i skrót zgłaszającego. Zapytania potwierdza Firebase App Check, tak jak przy poleceniach.</p>
+  <p>Podstawą prawną jest wykonanie umowy, czyli prowadzenie rankingu, do którego dołączasz (art. 6 ust. 1 lit. b RODO), a przy ochronie przed oszustwami i obsłudze zgłoszeń nasz prawnie uzasadniony interes (art. 6 ust. 1 lit. f RODO). Wpisy trzymamy, dopóki jesteś w rankingu. Usuniesz je w każdej chwili: <em>Ranking tygodnia → „?” → Opuść ranking</em>. Samo odinstalowanie aplikacji ich nie usuwa; możesz wtedy napisać do nas, podając nick.</p>
+  <h3>Ranking obrażeń w czasie wydarzeń</h3>
+  <p>W czasie niektórych wydarzeń w aplikacji (np. na Wielkanoc) działa osobny, też dobrowolny ranking graczy, którzy zadali najwięcej obrażeń bossowi. Dopóki sam do niego nie dołączysz, nic nie wysyłamy. Po dołączeniu zapisujemy dla tego wydarzenia to samo, co w rankingu tygodnia, tylko zamiast punktów z zadań łączną liczbę zadanych obrażeń. Obowiązują te same zasady i podstawy prawne. Wpis usuniesz przyciskiem <em>Opuść ranking</em> pod listą graczy, a po zakończeniu wydarzenia na Twoją prośbę wysłaną mailem.</p>
+
+  <h2>5. Premium i płatności</h2>
   <p>Płatności za Premium obsługuje Google Play. Nie widzimy numeru Twojej karty ani innych danych płatniczych — aplikacja otrzymuje od Google Play jedynie informację, czy Premium jest aktywne. Zasady przetwarzania danych przy zakupach opisuje <a href="https://policies.google.com/privacy?hl=pl">Polityka prywatności Google</a>.</p>
 
-  <h2>5. Uprawnienia aplikacji</h2>
-  <p>Aplikacja potrzebuje dostępu do internetu, aby wyświetlać reklamy i obsługiwać zakupy w Google Play. Nie korzysta z lokalizacji GPS, kontaktów, aparatu ani mikrofonu.</p>
+  <h2>6. Uprawnienia aplikacji</h2>
+  <p>Aplikacja potrzebuje dostępu do internetu, aby wyświetlać reklamy, obsługiwać zakupy w Google Play i liczyć polecenia znajomym oraz prowadzić rankingi. Gdy wkleisz link do partii z Lichess, aplikacja pobiera jej ruchy z serwera lichess.org: wysyła tylko numer partii z tego linku, a serwer, jak przy każdej stronie internetowej, widzi adres IP. Gdy w ekranie „Twój bliźniak” podasz nick z Lichess lub Chess.com, aplikacja wysyła ten nick do lichess.org albo api.chess.com i pobiera Twoje publiczne partie. Analiza partii odbywa się w całości w telefonie. Nie korzysta z lokalizacji GPS, kontaktów, aparatu ani mikrofonu.</p>
   <p>Aplikacja nie ma dostępu do Twojej galerii. Jeśli chcesz ustawić własne zdjęcie jako awatar, wybierasz je w systemowym oknie wyboru zdjęć Androida, a aplikacja dostaje tylko to jedno zdjęcie. Przycięty awatar zostaje w telefonie i nie jest nigdzie wysyłany.</p>
-  <p>Powiadomienia: aplikacja może raz dziennie, o 19:00, przypomnieć Ci o serii dni, jeśli tego dnia jeszcze nie grałeś. Przypomnienie jest ustawiane w samym telefonie (bez żadnego serwera) i nie wysyła żadnych danych. Na Androidzie 13 i nowszym aplikacja zapyta o zgodę na powiadomienia. Wyłączysz je w <em>Profil → Ustawienia → Przypomnienie o serii</em> albo w ustawieniach Androida.</p>
+  <p>Powiadomienia: aplikacja może raz dziennie, o 19:00, przypomnieć Ci o serii dni, jeśli tego dnia jeszcze nie grałeś. Przypomnienie jest ustawiane w samym telefonie (bez żadnego serwera) i nie wysyła żadnych danych. Na Androidzie 13 i nowszym aplikacja zapyta o zgodę na powiadomienia. Jeśli jesteś w rankingu tygodnia, telefon przypomni Ci też raz w tygodniu, że do końca zostały 24 godziny. Oba przypomnienia wyłączysz w <em>Profil → Ustawienia</em> albo w ustawieniach Androida.</p>
 
-  <h2>6. Dzieci</h2>
+  <h2>7. Dzieci</h2>
   <p>Chessini nie jest skierowana do dzieci poniżej 13 lat i świadomie nie zbieramy ich danych.</p>
 
-  <h2>7. Przekazywanie danych poza Europę</h2>
+  <h2>8. Przekazywanie danych poza Europę</h2>
   <p>Google może przetwarzać dane z reklam również poza Europejskim Obszarem Gospodarczym, stosując zabezpieczenia wymagane przez prawo UE (np. standardowe klauzule umowne lub EU-U.S. Data Privacy Framework).</p>
 
-  <h2>8. Twoje prawa</h2>
-  <p>Zgodnie z RODO masz prawo do dostępu do swoich danych, ich sprostowania, usunięcia, ograniczenia przetwarzania, przenoszenia oraz do sprzeciwu, a także do wycofania zgody w dowolnym momencie (bez wpływu na wcześniejsze przetwarzanie). Ponieważ nie przechowujemy Twoich danych na żadnym serwerze, większość tych praw wykonasz sam — w telefonie lub w ustawieniach reklam Google. Jeśli potrzebujesz pomocy, napisz do nas. Masz też prawo złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych (<a href="https://uodo.gov.pl">uodo.gov.pl</a>).</p>
+  <h2>9. Twoje prawa</h2>
+  <p>Zgodnie z RODO masz prawo do dostępu do swoich danych, ich sprostowania, usunięcia, ograniczenia przetwarzania, przenoszenia oraz do sprzeciwu, a także do wycofania zgody w dowolnym momencie (bez wpływu na wcześniejsze przetwarzanie). Ponieważ poza poleceniami i rankingami (punkt 4) nie przechowujemy Twoich danych na serwerze, większość tych praw wykonasz sam — w telefonie lub w ustawieniach reklam Google. Jeśli potrzebujesz pomocy, napisz do nas. Masz też prawo złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych (<a href="https://uodo.gov.pl">uodo.gov.pl</a>).</p>
 
-  <h2>9. Ta strona internetowa</h2>
+  <h2>10. Ta strona internetowa</h2>
   <p>Ta strona nie używa plików cookie ani narzędzi analitycznych. Jest hostowana w usłudze GitHub Pages (GitHub, Inc.), która — jak każdy serwer — może technicznie rejestrować adresy IP odwiedzających w celach bezpieczeństwa. Szczegóły: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>.</p>
 
-  <h2>10. Zmiany polityki</h2>
+  <h2>11. Zmiany polityki</h2>
   <p>Jeśli zmienimy sposób działania aplikacji w zakresie danych (np. dodamy konta użytkowników), zaktualizujemy tę politykę i datę na górze strony. O ważnych zmianach poinformujemy w aplikacji.</p>
 
-  <h2>11. Kontakt</h2>
+  <h2>12. Kontakt</h2>
   <p>Pytania dotyczące prywatności: <a href="mailto:chessini.support@gmail.com">chessini.support@gmail.com</a>.</p>
 </main>
 
