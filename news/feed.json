@@ -1,7 +1,28 @@
 {
   "version": 1,
-  "updated": "2026-12-24T06:40:17Z",
+  "updated": "2026-12-25T06:39:11Z",
   "items": [
+    {
+      "id": "adewumi-third-gm-norm",
+      "date": "2026-12-23",
+      "category": "people",
+      "title": {
+        "pl": "Tani Adewumi: ze schroniska dla bezdomnych do progu tytułu arcymistrza",
+        "en": "Tani Adewumi: from a homeless shelter to the brink of the grandmaster title",
+        "ru": "Тани Адевуми: из приюта для бездомных к порогу звания гроссмейстера",
+        "hi": "तानी अदेवुमी: बेघरों के आश्रय से ग्रैंडमास्टर ख़िताब की दहलीज़ तक"
+      },
+      "summary": {
+        "pl": "W 2019 roku ośmioletni uchodźca z Nigerii mieszkał z rodziną w schronisku w Nowym Jorku i wygrał szkolne mistrzostwa stanu. Dziś Tani Adewumi ma 16 lat i wygrał juniorskie mistrzostwa Ameryki Północnej z wynikiem 7,5 z 9. Zdobył trzecią normę arcymistrzowską i przekroczył 2500 punktów. Tytuł musi jeszcze zatwierdzić FIDE.",
+        "en": "In 2019 an eight-year-old refugee from Nigeria was living with his family in a New York shelter when he won a state school championship. Now 16, Tani Adewumi has won the North American Junior Championship with 7.5 out of 9. He earned his third grandmaster norm and passed 2500 points. FIDE still has to approve the title.",
+        "ru": "В 2019 году восьмилетний беженец из Нигерии жил с семьёй в приюте в Нью-Йорке и выиграл школьное первенство штата. Сейчас Тани Адевуми 16 лет, и он выиграл юниорский чемпионат Северной Америки: 7,5 очка из 9. Он выполнил третью гроссмейстерскую норму и преодолел отметку 2500. Звание ещё должна утвердить ФИДЕ.",
+        "hi": "2019 में नाइजीरिया से आया आठ साल का एक शरणार्थी बच्चा न्यूयॉर्क के एक आश्रय में परिवार के साथ रहता था और उसने राज्य की स्कूल चैंपियनशिप जीती। आज तानी अदेवुमी 16 साल के हैं और उन्होंने 9 में से 7.5 अंक बनाकर उत्तर अमेरिकी जूनियर चैंपियनशिप जीत ली है। उन्होंने तीसरा ग्रैंडमास्टर नॉर्म पाया और 2500 अंक पार किए। ख़िताब को अभी FIDE की मंज़ूरी मिलनी बाकी है।"
+      },
+      "source": {
+        "name": "FIDE",
+        "url": "https://www.fide.com/2026-north-american-junior-championship/"
+      }
+    },
     {
       "id": "wrb-istanbul-preview",
       "date": "2026-12-22",
@@ -22,6 +43,27 @@
       "source": {
         "name": "FIDE",
         "url": "https://www.fide.com/istanbul-prepares-for-a-spectacular-end-to-the-chess-year/"
+      }
+    },
+    {
+      "id": "sitges-jacobson",
+      "date": "2026-12-22",
+      "category": "tournament",
+      "title": {
+        "pl": "Brandon Jacobson wygrywa w Sitges z wynikiem 9 z 10",
+        "en": "Brandon Jacobson wins in Sitges with 9 out of 10",
+        "ru": "Брэндон Джейкобсон выиграл в Ситжесе: 9 из 10",
+        "hi": "ब्रैंडन जैकबसन ने सिटजेस में 10 में से 9 अंक बनाकर जीत हासिल की"
+      },
+      "summary": {
+        "pl": "Amerykański arcymistrz Brandon Jacobson wygrał otwarty turniej w hiszpańskim Sitges. Osiem partii wygrał, dwie zremisował i wyprzedził rywali o cały punkt. Drugi był Wołodymyr Wetoszko z Ukrainy. Po dniu przerwy Jacobson wygrał pięć partii z rzędu.",
+        "en": "American grandmaster Brandon Jacobson won the open tournament in Sitges, Spain. He won eight games, drew two and finished a full point ahead of the field. Volodymyr Vetoshko of Ukraine came second. After the rest day Jacobson won five games in a row.",
+        "ru": "Американский гроссмейстер Брэндон Джейкобсон выиграл открытый турнир в испанском Ситжесе. Восемь побед, две ничьи и отрыв в целое очко. Вторым стал украинец Владимир Ветошко. После выходного дня Джейкобсон выиграл пять партий подряд.",
+        "hi": "अमेरिकी ग्रैंडमास्टर ब्रैंडन जैकबसन ने स्पेन के सिटजेस में ओपन टूर्नामेंट जीता। उन्होंने आठ बाज़ियाँ जीतीं, दो ड्रॉ खेलीं और बाकी सबसे पूरा एक अंक आगे रहे। यूक्रेन के वोलोदिमिर वेतोश्को दूसरे स्थान पर रहे। विश्राम के दिन के बाद जैकबसन ने लगातार पाँच बाज़ियाँ जीतीं।"
+      },
+      "source": {
+        "name": "ChessBase",
+        "url": "https://en.chessbase.com/post/sunway-sitges-2026-final-report"
       }
     },
     {
