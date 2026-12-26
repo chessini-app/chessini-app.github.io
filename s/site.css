@@ -51,7 +51,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .live .poster { opacity: 0; transition: opacity 0s .5s; }
 .shade { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(rgba(14, 9, 40, .55), transparent 24%); }
 .tall .shade { background: linear-gradient(rgba(14, 9, 40, .6), rgba(14, 9, 40, .28) 32%, transparent 46%); }
-.steps { grid-area: 1 / 1; position: relative; pointer-events: none; }
+/* Nothing may stick out sideways: a phone would make the whole page wider than its screen, and what is pinned would slide away. */
+.steps { grid-area: 1 / 1; position: relative; min-width: 0; overflow-x: clip; pointer-events: none; }
 .step { height: 175vh; }
 .hero { height: 100vh; height: 100svh; }
 .say { position: sticky; top: 24vh; max-width: 560px; margin-left: var(--pad); opacity: var(--on, 1); }
@@ -76,7 +77,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .e .say p { font-size: clamp(20px, 1.7vw, 26px); color: var(--ivory); }
 .flat #solve, html:not(.js) #solve { display: none; }
 
-.score { position: absolute; left: 0; right: 0; bottom: 0; padding: 26px 0 max(20px, env(safe-area-inset-bottom)); opacity: 0; transition: opacity .4s; pointer-events: none; overflow: hidden; background: linear-gradient(transparent, rgba(14, 9, 40, .7) 60%); }
+.score { position: absolute; left: 0; right: 0; bottom: 0; bottom: calc(100lvh - 100dvh); padding: 26px 0 max(20px, env(safe-area-inset-bottom)); opacity: 0; transition: opacity .4s; pointer-events: none; overflow: hidden; background: linear-gradient(transparent, rgba(14, 9, 40, .7) 60%); }
 .playing.live .score { opacity: 1; }
 .score ol { position: relative; left: 50%; display: flex; width: max-content; gap: 4px; transition: transform .45s cubic-bezier(.3, 1, .4, 1); }
 .score li { padding: 7px 12px; font: 600 20px/1.2 var(--display); color: rgba(248, 241, 228, .34); border-radius: 10px; white-space: nowrap; transition: color .3s; }
@@ -97,7 +98,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .tall #status { font-size: clamp(18px, 4.8vw, 28px); margin-top: 14px; }
 .tall .hero .free { position: fixed; display: none; }
 .tall .row { gap: 10px; } .tall .row .btn { margin-top: 6px; }
-.tall .e .say h2 { font-size: clamp(60px, 19vw, 150px); }
+.tall .e .say h2 { font-size: clamp(48px, 17vw, 150px); }
 .tall .sign { width: 46px; height: 46px; font-size: 24px; }
 .tall .score li { font-size: 18px; }
 
@@ -280,15 +281,19 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .item { padding: 34px 0; border-top: 1px solid var(--line); scroll-margin-top: 90px; }
 .item time { color: var(--quiet); font-size: 16px; } .item h2 { font-size: clamp(26px, 2.5vw, 36px); margin: 6px 0 12px; line-height: 1.08; } .item .src { margin-top: 12px; font-size: 15px; color: var(--quiet); }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
-.say::before { content: ''; position: absolute; z-index: -1; inset: -50px -90px -60px; background: radial-gradient(closest-side, rgba(16, 10, 44, .62), rgba(16, 10, 44, 0)); }
+.say::before { content: ''; position: absolute; z-index: -1; inset: -50px -90px -60px; pointer-events: none; background: radial-gradient(closest-side, rgba(16, 10, 44, .62), rgba(16, 10, 44, 0)); }
 .e .say::before { display: none; }
 .e .say h2, .e .say p { color: var(--ink); text-shadow: none; }
 .squares img[src*=bp], .squares img[src*=wr] { height: 52%; }
 @media (max-width: 860px) { .squares img[src*=bp], .squares img[src*=wr] { height: 31%; } }
-@media (max-width: 520px) { .hero .row { flex-wrap: nowrap; gap: 8px; } .hero .row .btn { padding: 13px 15px; font-size: 15.5px; white-space: nowrap; } .tall #status { margin-bottom: 12px; } }
+@media (max-width: 520px) { .hero .row { gap: 8px; } .tall .hero .row .btn { padding: 13px clamp(9px, 3.4vw, 15px); font-size: clamp(14px, 4vw, 15.5px); white-space: nowrap; } .tall #status { margin-bottom: 12px; } }
 .flat:not(.tall) .b .say, .flat:not(.tall) .d .say { margin-left: var(--pad); }
 .flat:not(.tall) .step:not(.hero) .say { max-width: min(520px, 40vw); }
 .flat .hero .free, .flat .score { display: none; }
 /* The sun is up behind the menu. */
 .dawn:not(.down) .top:not(:has(.open)) .brand { color: #1a1440; }
 @media (min-width: 1241px) { .dawn:not(.down) #links a { color: #1a1440; } }
+@media (max-width: 420px) {
+  .top { padding-inline: 16px; } .brand { gap: 9px; font-size: clamp(20px, 6.2vw, 26px); }
+  .burger { padding-inline: 13px; } .top .go { margin-left: 4px; padding-inline: 15px; }
+}
