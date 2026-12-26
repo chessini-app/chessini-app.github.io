@@ -1,9 +1,13 @@
-/* The site's own ad (see ads.js): a night picture, one sentence, one button. */
-.ad.own { position: relative; display: flex; flex-direction: column; width: 160px; height: 600px; padding: 22px 14px 16px; border-radius: 20px; overflow: hidden; text-decoration: none; text-align: left;
-  color: #f8f1e4; background: linear-gradient(#1c1658 24%, rgba(28, 22, 88, 0) 46%), url(phone.webp) center 100% / auto 76% no-repeat #1c1658; }
-.ad.own b { font: 700 25px/1.05 Chessini, sans-serif; letter-spacing: -.02em; }
-.ad.own span { margin-top: 10px; font: 500 14px/1.4 Text, sans-serif; color: #e3d9f5; }
-.ad.own em { margin-top: auto; padding: 13px 8px; border-radius: 14px; background: #ffc933; color: #2a1a00; text-align: center; font: 700 15px/1.1 Text, sans-serif; }
-.ad.own:hover em { background: #ffd95f; }
-.wide .ad.own, .ad-place .ad.own { width: 300px; }
-@media (min-width: 1640px) { #side .ad.own { width: 300px; padding: 28px 24px 24px; } #side .ad.own b { font-size: 36px; } #side .ad.own span { font-size: 16px; } #side .ad.own em { font-size: 17px; padding: 16px; } }
+/* The site's own ad (see ads.js): the app's green board, its icon and its real Start screen (pictures: tools/site/shots/tiles.sh). */
+.ad.own { position: relative; z-index: 0; display: flex; flex-direction: column; width: 160px; height: 600px; padding: 18px 14px 16px; border-radius: 20px; overflow: hidden; text-decoration: none; text-align: left; color: #f8f6ef; background: #0b4a30; }
+.ad.own::before { content: ''; position: absolute; z-index: -2; left: -120%; right: -120%; top: -20%; bottom: -30%; background: conic-gradient(#2f9e5f 25%, #0b5535 0 50%, #2f9e5f 0 75%, #0b5535 0) 0 0 / 150px 150px; transform: perspective(700px) rotateX(46deg) rotateZ(-24deg); }
+.ad.own::after { content: ''; position: absolute; z-index: -1; inset: 0; background: url(phone-en.webp) center calc(100% - 74px) / auto 268px no-repeat, linear-gradient(rgba(5, 40, 25, .94) 30%, rgba(5, 40, 25, .1) 62%); }
+.ad.own.pl::after { background-image: url(phone-pl.webp), linear-gradient(rgba(5, 40, 25, .94) 30%, rgba(5, 40, 25, .1) 62%); }
+.ad.own i { display: flex; align-items: center; gap: 8px; font: 700 17px/1 Chessini, sans-serif; letter-spacing: -.02em; } .ad.own i img { width: 34px; height: 34px; border-radius: 9px; }
+.ad.own b { margin-top: 16px; font: 700 25px/1.05 Chessini, sans-serif; letter-spacing: -.02em; }
+.ad.own span { margin-top: 8px; font: 500 14px/1.4 Text, sans-serif; color: #dcefe2; }
+.ad.own em { margin-top: auto; padding: 14px 8px; border-radius: 14px; background: #fff; color: #0e5b3f; text-align: center; font: 700 15px/1.1 Text, sans-serif; box-shadow: 0 8px 20px rgba(0, 25, 12, .35); }
+.ad.own:hover em { background: #e6f3ea; }
+.wide .ad.own, .ad-place .ad.own { width: 300px; padding: 22px 20px 20px; }
+:is(.wide, .ad-place) .ad.own::after { background-size: auto 372px, auto; background-position: center calc(100% - 68px), 0 0; } :is(.wide, .ad-place) .ad.own i { font-size: 21px; } :is(.wide, .ad-place) .ad.own em { font-size: 17px; padding: 17px; }
+@media (min-width: 1640px) { #side .ad.own { width: 300px; padding: 22px 20px 20px; } #side .ad.own::after { background-size: auto 372px, auto; background-position: center calc(100% - 68px), 0 0; } #side .ad.own span { font-size: 16px; } #side .ad.own em { font-size: 17px; padding: 17px; } }

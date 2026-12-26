@@ -31,11 +31,11 @@ window.chessiniAds = {
   },
   own(box, pl) {
     const a = document.createElement('a');
-    a.className = 'ad own';
+    a.className = `ad own ${pl ? 'pl' : 'en'}`;
     a.target = '_blank';
     a.rel = 'noopener';
     a.href = 'https://play.google.com/store/apps/details?id=pl.chessini.app&referrer=utm_source%3Dstrona%26utm_medium%3Dbaner';
-    a.innerHTML = `<b>${pl ? 'Weź szachy ze sobą' : 'Take chess with you'}</b>
+    a.innerHTML = `<i><img src="/app/icons/Icon-192.png" alt="" width="44" height="44">Chessini</i><b>${pl ? 'Weź szachy ze sobą' : 'Take chess with you'}</b>
       <span>${pl ? 'Chessini na Androida działa też bez internetu.' : 'Chessini for Android works offline too.'}</span>
       <em>${pl ? 'Pobierz za darmo' : 'Get it free'}</em>`;
     box.replaceChildren(a);
