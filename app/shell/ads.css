@@ -1,0 +1,9 @@
+/* The site's own ad (see ads.js): a night picture, one sentence, one button. */
+.ad.own { position: relative; display: flex; flex-direction: column; width: 160px; height: 600px; padding: 22px 14px 16px; border-radius: 20px; overflow: hidden; text-decoration: none; text-align: left;
+  color: #f8f1e4; background: linear-gradient(#1c1658 24%, rgba(28, 22, 88, 0) 46%), url(phone.webp) center 100% / auto 76% no-repeat #1c1658; }
+.ad.own b { font: 700 25px/1.05 Chessini, sans-serif; letter-spacing: -.02em; }
+.ad.own span { margin-top: 10px; font: 500 14px/1.4 Text, sans-serif; color: #e3d9f5; }
+.ad.own em { margin-top: auto; padding: 13px 8px; border-radius: 14px; background: #ffc933; color: #2a1a00; text-align: center; font: 700 15px/1.1 Text, sans-serif; }
+.ad.own:hover em { background: #ffd95f; }
+.wide .ad.own, .ad-place .ad.own { width: 300px; }
+@media (min-width: 1640px) { #side .ad.own { width: 300px; padding: 28px 24px 24px; } #side .ad.own b { font-size: 36px; } #side .ad.own span { font-size: 16px; } #side .ad.own em { font-size: 17px; padding: 16px; } }

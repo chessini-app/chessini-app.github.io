@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chessini-app.github.io/sitemap.xml

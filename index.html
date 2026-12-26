@@ -3,145 +3,154 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chessini – zadania szachowe, lekcje i gra z botem</title>
-<meta name="description" content="Zostań lepszym szachistą w kilka minut dziennie: ponad 44 000 zadań na Twoim poziomie, lekcje od podstaw, debiuty, gra z botem z analizą partii. Za darmo na Androida.">
-<meta property="og:title" content="Chessini – zadania szachowe, lekcje i gra z botem">
-<meta property="og:description" content="Zostań lepszym szachistą w kilka minut dziennie: ponad 44 000 zadań na Twoim poziomie, lekcje od podstaw, debiuty, gra z botem z analizą partii. Za darmo na Androida.">
-<meta property="og:image" content="https://chessini-app.github.io/assets/icon-512.png">
-<meta name="theme-color" content="#0E5B3F">
-<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
-<link rel="icon" href="assets/favicon.png" sizes="64x64">
-<link rel="apple-touch-icon" href="assets/icon-180.png">
+<title>Chessini: szachy online za darmo. Zadania, lekcje, boty i analiza partii</title>
+<meta name="description" content="Graj w szachy i ucz się w przeglądarce, za darmo i bez konta: 44 460 zadań, 131 lekcji, boty grające jak ludzie, analiza partii ze Stockfishem i historia szachów.">
+<link rel="canonical" href="https://chessini-app.github.io/">
 <link rel="alternate" hreflang="pl" href="https://chessini-app.github.io/">
-<link rel="alternate" hreflang="en" href="https://chessini-app.github.io/index-en.html">
-<link rel="stylesheet" href="assets/style.css?v=2">
+<link rel="alternate" hreflang="en" href="https://chessini-app.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://chessini-app.github.io/en/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Chessini">
+<meta property="og:title" content="Chessini: szachy online za darmo. Zadania, lekcje, boty i analiza partii">
+<meta property="og:description" content="Graj w szachy i ucz się w przeglądarce, za darmo i bez konta: 44 460 zadań, 131 lekcji, boty grające jak ludzie, analiza partii ze Stockfishem i historia szachów.">
+<meta property="og:url" content="https://chessini-app.github.io/">
+<meta property="og:image" content="https://chessini-app.github.io/s/og-pl.jpg">
+<meta property="og:locale" content="pl_PL">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#150f2e">
+<link rel="icon" href="/app/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="preload" href="/app/shell/display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/app/shell/fonts.css">
+<link rel="stylesheet" href="/app/shell/ads.css">
+<link rel="stylesheet" href="/s/site.css?v=0c7ca8b3">
+<link rel="preload" href="/s/knight.bin" as="fetch" crossorigin>
+<script>document.documentElement.className='js';(function(){try{var s=sessionStorage,l=navigator.languages||[navigator.language];if(!s.chosen&&!/chessini-app/.test(document.referrer)&&!/bot|crawl|spider|lighthouse/i.test(navigator.userAgent)&&!l.some(function(x){return/^pl/i.test(x)})&&!/[?&]pl/.test(location.search)){s.chosen=1;location.replace('/en/'+location.search+location.hash)}}catch(e){}})()</script>
+<script type="module" src="/s/home.js?v=0577fc87"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Chessini","url":"https://chessini-app.github.io/","applicationCategory":"GameApplication","operatingSystem":"Any","inLanguage":["pl","en"],"offers":{"@type":"Offer","price":"0","priceCurrency":"PLN"}}</script>
 </head>
-<body>
-<div class="wrap">
-  <header class="top">
-    <a class="brand" href="./"><img src="assets/logo.svg" alt="">Chessini</a>
-    <nav class="nav">
-      <a class="hide-sm" href="#funkcje">Funkcje</a>
-      <a class="hide-sm" href="#premium">Premium</a>
-      <a href="index-en.html">English</a>
-      <a class="cta-mini" href="https://play.google.com/store/apps/details?id=pl.chessini.app">Pobierz</a>
-    </nav>
-  </header>
+<body class="home">
+<a class="skip" href="#main">Przejdź do treści</a>
+<header class="top">
+  <a class="brand" href="/"><img src="/app/icons/Icon-192.png" alt="" width="40" height="40">Chessini</a>
+  <nav aria-label="Główne">
+    <button class="burger" type="button" aria-expanded="false" aria-controls="links">Menu</button>
+    <div id="links">
+      <a href="/app/?go=solve&amp;lang=pl">Zadania</a>
+      <a href="/app/?go=play&amp;lang=pl">Gra z botem</a>
+      <a href="/nauka/">Lekcje</a>
+      <a href="/debiuty/">Debiuty</a>
+      <a href="/historia-szachow/">Historia szachów</a>
+      <a href="/aktualnosci/">Aktualności</a>
+      <a class="lang" href="/en/" lang="en" hreflang="en">English</a>
+    </div>
+    <a class="go" href="/app/?lang=pl">Zagraj</a>
+  </nav>
+</header>
 
-  <section class="hero2">
-    <div class="copy">
-      <span class="pill">♞ Nowa aplikacja szachowa na Androida</span>
-      <h1>Zostań lepszym szachistą. <em>Kilka minut dziennie.</em></h1>
-      <p class="lead">Chessini to trener szachowy w Twojej kieszeni. Rozwiązuj zadania dopasowane do Twojego poziomu, ucz się debiutów i matowania, zagraj z botem i patrz, jak z dnia na dzień rośnie Twój ranking.</p>
-      <div class="cta"><a class="play" href="https://play.google.com/store/apps/details?id=pl.chessini.app"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.6v18.8c0 .5.5.8.9.6L15 12 4.9 2a.6.6 0 0 0-.9.6z" fill="#00C3FF"/><path d="M15 12 4.9 2l12.2 7z" fill="#00F076"/><path d="M15 12 4.9 22l12.2-7z" fill="#FF3A44"/><path d="M17.1 9 15 12l2.1 3 3.5-2a1.2 1.2 0 0 0 0-2z" fill="#FFD400"/></svg><span><small>Pobierz za darmo</small>Google Play</span></a><a class="ghost" href="#funkcje">Zobacz, co potrafi ↓</a></div>
-      <div class="facts"><div><b>44 000+</b>zadań z prawdziwych partii</div><div><b>37</b>debiutów, obron i pułapek</div><div><b>17</b>lekcji od zera do mata</div><div><b>10</b>obozów w drodze na szczyt</div></div>
-    </div>
-    <div class="stage" aria-hidden="true">
-      <div class="phone p1"><img src="assets/pl-modes.webp" alt="" width="600" height="1170"></div>
-      <div class="phone p2"><img src="assets/pl-home.webp" alt="" width="600" height="1170"></div>
-      <div class="phone p3"><img src="assets/pl-puzzle.webp" alt="" width="600" height="1170"></div>
-    </div>
-  </section>
-
-  <section class="why">
-    <div class="kicker">Dlaczego Chessini</div>
-    <h2>Każda minuta czegoś Cię uczy</h2>
-    <p>Nie przewijasz bez celu. Rozwiązujesz, rozumiesz, zapamiętujesz – i po tygodniu widzisz różnicę na szachownicy.</p>
-  </section>
-  <div class="reasons"><div class="reason"><div class="n">1</div><h3>Krótko i konkretnie</h3><p>Jedno zadanie to często mniej niż minuta. Idealne w autobusie, w przerwie albo przed snem.</p></div><div class="reason"><div class="n">2</div><h3>Zawsze na Twoim poziomie</h3><p>Osobny ranking ELO dla każdego trybu dobiera zadania tak, żeby było trudno, ale do zrobienia. Łatwe, średnie albo trudne – wybierasz Ty.</p></div><div class="reason"><div class="n">3</div><h3>Widzisz, że rośniesz</h3><p>Wykres dzień po dniu, poziomy, 32 osiągnięcia, seria dni i seria bez błędów. Postęp, który czuć.</p></div></div>
-
-  <div id="funkcje"></div>
-  <section class="feature">
-    <div class="shot"><div class="phone"><img src="assets/pl-puzzle.webp" alt="Znajdź ruch, który wygrywa partię" width="600" height="1170"></div></div>
-    <div>
-      <div class="kicker">Zadania</div>
-      <h2>Znajdź ruch, który wygrywa partię</h2>
-      <p>Prawdziwe pozycje z partii szachowych: maty, widełki, związania, poświęcenia. Po każdym zadaniu Chessini tłumaczy prostymi słowami, dlaczego ten ruch działa.</p>
-      <ul class="ticks"><li>Zadanie dnia z podwójnym XP</li><li>Bonus za tempo i za serię bez błędów</li><li>Zapisuj ulubione zadania i notatki</li></ul>
-    </div>
-  </section>
-  <section class="feature flip">
-    <div class="shot"><div class="phone"><img src="assets/pl-modes.webp" alt="Graj tak, jak lubisz" width="600" height="1170"></div></div>
-    <div>
-      <div class="kicker">Trzy tryby</div>
-      <h2>Graj tak, jak lubisz</h2>
-      <p>Każdy tryb ma własny ranking i własny poziom trudności – możesz być mistrzem na spokojnie i dopiero uczyć się grania na czas.</p>
-      <ul class="ticks"><li><b>Klasyczny</b> – z jedną podpowiedzią na zadanie</li><li><b>Bez podpowiedzi</b> – sam na sam z pozycją</li><li><b>Na czas</b> – 30 sekund na decyzję</li></ul><div class="chips"><span class="chip g">Klasyczny</span><span class="chip b">Bez podpowiedzi</span><span class="chip c">Na czas</span></div>
-    </div>
-  </section>
-  <section class="feature">
-    <div class="shot"><div class="phone"><img src="assets/pl-lessons.webp" alt="Od pierwszego ruchu do pierwszego mata" width="600" height="1170"></div></div>
-    <div>
-      <div class="kicker">Nauka</div>
-      <h2>Od pierwszego ruchu do pierwszego mata</h2>
-      <p>Interaktywne lekcje, w których sam przesuwasz figury. Zaczynasz od ruchów pionów, a kończysz na matowaniu wieżą i hetmanem – krok po kroku, bez nudnej teorii.</p>
-      <ul class="ticks"><li>Podstawy, zapis ruchów i taktyka: widełki, związanie, rentgen</li><li>Cały dział „Szach mat” z zaznaczonymi polami, żeby nie zrobić pata</li><li>Trenażery matowania przeciwko królowi, który broni się najlepiej, jak może</li></ul>
-    </div>
-  </section>
-  <section class="feature flip">
-    <div class="shot"><div class="phone"><img src="assets/pl-openings.webp" alt="Debiuty, obrony i pułapki do opanowania" width="600" height="1170"></div></div>
-    <div>
-      <div class="kicker">Debiuty</div>
-      <h2>Debiuty, obrony i pułapki do opanowania</h2>
-      <p>Partia włoska, obrona sycylijska, gambit hetmański i dziesiątki innych. Każdy ruch ma krótkie wyjaśnienie, a potem sprawdzasz się z pamięci.</p>
-      <ul class="ticks"><li>12 debiutów białymi i 12 obron czarnymi</li><li>13 pułapek, w które łapią się nawet doświadczeni gracze</li><li>Tryb „Nauka” ze strzałkami i „Sprawdzian” z pamięci</li></ul>
-    </div>
-  </section>
-  <section class="feature">
-    <div class="shot"><div class="phone"><img src="assets/pl-review.webp" alt="Zagraj partię i zobacz, gdzie uciekła" width="600" height="1170"></div></div>
-    <div>
-      <div class="kicker">Gra z botem</div>
-      <h2>Zagraj partię i zobacz, gdzie uciekła</h2>
-      <p>Boty od 400 do 2000 ELO grają jak ludzie na swoim poziomie. Po partii dostajesz analizę każdego ruchu – najszybszy sposób, żeby grać lepiej.</p>
-      <ul class="ticks"><li>Zobacz, które ruchy były genialne</li><li>Znajdź moment, w którym partia uciekła</li><li>Poznaj ruch, który był lepszy</li></ul>
-    </div>
-  </section>
-  <section class="feature flip">
-    <div class="shot"><div class="phone"><img src="assets/pl-climb.webp" alt="Pokonaj dziesięć botów i zdobądź szczyt" width="600" height="1170"></div></div>
-    <div>
-      <div class="kicker">Wyprawa na szczyt</div>
-      <h2>Pokonaj dziesięć botów i zdobądź szczyt</h2>
-      <p>Górska wyprawa od Początkującego do Mistrza. Każdy obóz to mocniejszy przeciwnik i wskazówka przewodnika. Na szczycie czeka wyjątkowa nagroda.</p>
-      <ul class="ticks"><li>10 obozów: od 400 do 2000 ELO</li><li>Punkty XP za każde zdobyte miejsce</li><li>Osiągnięcie „Na szczycie” i szachownica „Szczyt”</li></ul>
-    </div>
-  </section>
-  <section class="feature">
-    <div class="shot"><div class="phone"><img src="assets/pl-home.webp" alt="Wracasz, bo chcesz" width="600" height="1170"></div></div>
-    <div>
-      <div class="kicker">Codziennie</div>
-      <h2>Wracasz, bo chcesz</h2>
-      <p>Seria dni z rzędu, klucz za każdy dzień i prezent za 7 dni z rzędu. A jeśli zapomnisz – Chessini delikatnie przypomni wieczorem.</p>
-      <ul class="ticks"><li>Klucze otwierają kolejne lekcje i debiuty</li><li>Własny awatar, szachownice i zestawy figur</li><li>Bez zakładania konta – postępy zostają w Twoim telefonie</li></ul>
-    </div>
-  </section>
-
-  <section class="premium" id="premium">
-    <div>
-      <div class="kicker">Chessini Premium</div>
-      <h2>Ćwicz to, co naprawdę Cię blokuje</h2>
-      <p>Chessini za darmo daje mnóstwo grania. Premium dokłada trening słabych stron: aplikacja zapamiętuje motywy, na których się mylisz, i układa z nich osobisty trening – aż słabość zamieni się w atut.</p>
-    </div>
-    <ul><li>Trening słabych stron</li><li>Bez reklam</li><li>Wszystkie lekcje, debiuty, obrony i pułapki od razu</li><li>Analiza partii bez limitu</li><li>Wszystkie szachownice</li><li>Wyprawa na szczyt bez dziennego limitu</li></ul>
-  </section>
-
-  <section class="final">
-    <img src="assets/icon-180.png" alt="">
-    <h2>Twój ruch.</h2>
-    <p>Pobierz Chessini i rozwiąż pierwsze zadanie jeszcze dziś. Za tydzień zobaczysz różnicę.</p>
-    <a class="play" href="https://play.google.com/store/apps/details?id=pl.chessini.app"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.6v18.8c0 .5.5.8.9.6L15 12 4.9 2a.6.6 0 0 0-.9.6z" fill="#00C3FF"/><path d="M15 12 4.9 2l12.2 7z" fill="#00F076"/><path d="M15 12 4.9 22l12.2-7z" fill="#FF3A44"/><path d="M17.1 9 15 12l2.1 3 3.5-2a1.2 1.2 0 0 0 0-2z" fill="#FFD400"/></svg><span><small>Pobierz za darmo</small>Google Play</span></a>
-    <div class="note">Za darmo, z opcjonalnym Premium · Android 7.0 lub nowszy · Polski i angielski</div>
-  </section>
-
-  <footer>
-    <div class="row">
-      <a href="privacy.html">Polityka prywatności</a>
-      <a href="privacy-en.html">Privacy Policy</a>
-      <a href="terms.html">Regulamin</a>
-      <a href="terms-en.html">Terms of Service</a>
-      <a href="mailto:chessini.support@gmail.com">Kontakt: chessini.support@gmail.com</a>
-    </div>
-    <p>© 2026 Chessini · Zadania pochodzą z otwartej bazy <a href="https://database.lichess.org/#puzzles">Lichess</a> (CC0).</p>
-  </footer>
+<main id="main">
+<div class="film">
+  <div class="stage">
+    <picture class="poster"><source media="(max-aspect-ratio: 95/100)" srcset="/s/night-tall.webp"><img src="/s/night-wide.webp" alt="" fetchpriority="high"></picture>
+    <canvas data-knight="/s/knight.bin" aria-label="Szachownica w 3D. Białe dają mata w dwóch ruchach." role="img"></canvas>
+    <div class="shade"></div>
+    <b class="sign" aria-hidden="true"></b>
+    <div class="score" aria-hidden="true"><ol></ol><p>Morphy przeciw księciu Brunszwiku i hrabiemu Isouard, Opera Paryska, 1858</p></div>
+  </div>
+  <div class="steps">
+    <section class="step hero"><div class="say">
+      <h1>Twój ruch.</h1>
+      <p id="status" aria-live="polite">Białe zaczynają i dają mata w dwóch ruchach. Kliknij figurę.</p>
+      <div class="row"><a class="btn gold" href="/app/?lang=pl">Zagraj w Chessini</a><button class="btn glass" id="solve" type="button">Pokaż rozwiązanie</button></div>
+      <p class="free">Zadania, lekcje, boty i analiza partii. Za darmo, od razu w przeglądarce, bez zakładania konta.</p>
+    </div></section>
+    <section class="step a"><div class="say"><h2>Każda partia zaczyna się tak samo.</h2><p>Dalej decydujesz Ty. W pięćdziesięciu debiutach, obronach i pułapkach poznasz powód każdego ruchu, a w 131 lekcjach całą resztę: od ruchów pionem po studia.</p><a class="btn glass" href="/app/?go=learn&amp;lang=pl">Zacznij się uczyć</a></div></section>
+    <section class="step b"><div class="say"><h2>Jeden ruch zmienia wszystko.</h2><p>Morphy oddaje skoczka i nagle czarny król nie ma dokąd uciec. 44 460 zadań z prawdziwych partii nauczy Cię widzieć takie ruchy, zanim zobaczy je przeciwnik.</p><a class="btn glass" href="/app/?go=solve&amp;lang=pl">Rozwiąż zadanie</a></div></section>
+    <section class="step c"><div class="say"><h2>Bot, który myli się jak człowiek.</h2><p>Chessini uczył się na milionach partii ludzi. Wybierasz poziom od 400 do 2000 ELO, a on gra tak, jak grają ludzie na tym poziomie: czasem świetnie, czasem z błędem.</p><a class="btn glass" href="/app/?go=play&amp;lang=pl">Zagraj z botem</a></div></section>
+    <section class="step d"><div class="say"><h2>Po partii wiesz dlaczego.</h2><p>Analiza ocenia każdy ruch, wskazuje moment, w którym partia się odwróciła, i pokazuje, co było lepsze. Działa też dla partii z Lichess i Chess.com.</p><a class="btn glass" href="/app/?go=mygames&amp;lang=pl">Wczytaj swoją partię</a></div></section>
+    <section class="step e"><div class="say"><h2>Szach mat.</h2><p>Paryska opera, 1858. Teraz Twoja kolej.</p><a class="btn gold" href="/app/?go=play&amp;lang=pl">Zagraj pierwszą partię</a></div></section>
+  </div>
 </div>
+
+<section class="all" id="wszystko">
+  <div class="in">
+    <h2>Wszystko, co jest w aplikacji, jest też tutaj.</h2>
+    <p class="lead">Wybierz pole i od razu zacznij. Postępy zapisują się w tej przeglądarce.</p>
+  </div>
+  <ul class="squares">
+    <li class="stands"><a href="/app/?go=solve&amp;lang=pl"><img src="/s/wq.webp" alt="" loading="lazy" width="420" height="640"><b>Zadania</b><span>44 460 pozycji z prawdziwych partii, dobieranych do Twojego poziomu.</span></a></li>
+    <li><a href="/app/?go=daily&amp;lang=pl"><b>Zadanie dnia</b><span>Jedno na każdy dzień. Seria rośnie, dopóki wracasz.</span></a></li>
+    <li><a href="/app/?go=play&amp;lang=pl"><b>Gra z botem</b><span>Od 400 do 2000 ELO, także w stylu Tala albo Capablanki.</span></a></li>
+    <li class="stands"><a href="/app/?go=analysis&amp;lang=pl"><img src="/s/bn.webp" alt="" loading="lazy" width="420" height="640"><b>Analiza pozycji</b><span>Wrzuć zrzut ekranu z szachownicą, a Stockfish znajdzie najlepszy ruch.</span></a></li>
+    <li><a href="/app/?go=sprint&amp;lang=pl"><b>Sprint</b><span>Ile zadań rozwiążesz w trzy minuty, mając trzy życia?</span></a></li>
+    <li class="stands"><a href="/app/?go=twin&amp;lang=pl"><img src="/s/bk.webp" alt="" loading="lazy" width="420" height="640"><b>Twój bliźniak</b><span>Bot, który gra Twoje debiuty i pokazuje, jak Cię pokonać.</span></a></li>
+    <li class="stands"><a href="/nauka/"><img src="/s/wb.webp" alt="" loading="lazy" width="420" height="640"><b>Lekcje</b><span>131 lekcji od pierwszego ruchu pionem po studia szachowe.</span></a></li>
+    <li><a href="/app/?go=mygames&amp;lang=pl"><b>Moje partie</b><span>Wczytaj partie z Lichess i Chess.com. Z błędów powstaną zadania.</span></a></li>
+    <li><a href="/app/?go=course-openings&amp;lang=pl"><b>Debiuty</b><span>50 debiutów, obron i pułapek, każdy ruch z wyjaśnieniem.</span></a></li>
+    <li class="stands"><a href="/app/?go=climb&amp;lang=pl"><img src="/s/wr.webp" alt="" loading="lazy" width="420" height="640"><b>Wyprawa na szczyt</b><span>Trzydzieści obozów, trzy szlaki i 90 gwiazdek do zdobycia.</span></a></li>
+    <li class="stands"><a href="/app/?go=blind&amp;lang=pl"><img src="/s/bp.webp" alt="" loading="lazy" width="420" height="640"><b>Niewidzialne szachy</b><span>Trzynaście kroków do gry bez patrzenia na figury.</span></a></li>
+    <li><a href="/app/?go=two&amp;lang=pl"><b>Gra we dwoje</b><span>Jeden ekran, dwóch graczy, zegar i szachy 960.</span></a></li>
+    <li class="stands"><a href="/app/?go=weak&amp;lang=pl"><img src="/s/bb.webp" alt="" loading="lazy" width="420" height="640"><b>Słabe strony</b><span>Chessini znajduje motywy, na których się potykasz.</span></a></li>
+    <li><a href="/app/?go=coach&amp;lang=pl"><b>Twój trener</b><span>Plan na cały tydzień i test w niedzielę.</span></a></li>
+    <li><a href="/app/?go=kingdom&amp;lang=pl"><b>Królestwo</b><span>Za bezbłędne zadania stawiasz budowle w czterech krainach.</span></a></li>
+    <li class="stands"><a href="/app/?go=quiz&amp;lang=pl"><img src="/s/wk.webp" alt="" loading="lazy" width="420" height="640"><b>Quiz</b><span>300 pytań o zasady, historię i mistrzów.</span></a></li>
+  </ul>
+</section>
+
+<section class="world">
+  <div class="in two">
+    <div>
+      <h2>Półtora tysiąca lat w jednym miejscu.</h2>
+      <ol class="eras">
+        <li style="--c:#c2582f"><a href="/historia-szachow/#chaturanga"><img src="/s/p/wP.webp" alt="" loading="lazy" width="64" height="64"><b>Początki</b><span>VI–XIII wiek</span></a></li>
+        <li style="--c:#97304f"><a href="/historia-szachow/#mad_queen"><img src="/s/p/wN.webp" alt="" loading="lazy" width="64" height="64"><b>Nowożytność</b><span>1475–1800</span></a></li>
+        <li style="--c:#4250a6"><a href="/historia-szachow/#london_1851"><img src="/s/p/wB.webp" alt="" loading="lazy" width="64" height="64"><b>Era romantyczna</b><span>1851–1885</span></a></li>
+        <li style="--c:#178055"><a href="/historia-szachow/#steinitz"><img src="/s/p/wR.webp" alt="" loading="lazy" width="64" height="64"><b>Mistrzowie świata</b><span>1886–1996</span></a></li>
+        <li style="--c:#1f6f8b"><a href="/historia-szachow/#deep_blue"><img src="/s/p/wQ.webp" alt="" loading="lazy" width="64" height="64"><b>Era komputerów</b><span>1997–2017</span></a></li>
+        <li style="--c:#7745a8"><a href="/historia-szachow/#carlsen"><img src="/s/p/wK.webp" alt="" loading="lazy" width="64" height="64"><b>Dziś</b><span>2013–2026</span></a></li>
+      </ol>
+      <div class="pair">
+        <div class="fresh" data-news><h3>Aktualności</h3><ul><li><a href="/aktualnosci/#adewumi-third-gm-norm"><time datetime="2026-12-23">23 grudnia</time><b>Tani Adewumi: ze schroniska dla bezdomnych do progu tytułu arcymistrza</b></a></li><li><a href="/aktualnosci/#wrb-istanbul-preview"><time datetime="2026-12-22">22 grudnia</time><b>Stambuł czeka na mistrzostwa świata w szachach szybkich i błyskawicznych</b></a></li><li><a href="/aktualnosci/#sitges-jacobson"><time datetime="2026-12-22">22 grudnia</time><b>Brandon Jacobson wygrywa w Sitges z wynikiem 9 z 10</b></a></li></ul>
+          <a class="more" href="/aktualnosci/">Wszystkie wiadomości</a></div>
+        <div class="fact" data-facts="[[&quot;269 ruchów, 20 godzin&quot;,&quot;Najdłuższa partia turniejowa w historii to Nikolić – Arsović z Belgradu (1989). Trwała 269 ruchów i ponad 20 godzin, a skończyła się remisem.&quot;],[&quot;125 partii z rzędu&quot;,&quot;Magnus Carlsen nie przegrał 125 partii klasycznych z rzędu, od lipca 2018 do października 2020 roku. Wcześniej rekordy należały do Michaiła Tala (95 partii) i Ding Lirena (100 partii).&quot;],[&quot;Stuletni arcymistrz&quot;,&quot;Jurij Awerbach, wielki znawca końcówek, był pierwszym arcymistrzem, który dożył 100 lat. Urodził się w 1922 roku i zmarł w 2022, kilka miesięcy po setnych urodzinach.&quot;],[&quot;11 z 11&quot;,&quot;Mistrzostwa USA na przełomie 1963 i 1964 roku Bobby Fischer wygrał z wynikiem 11 punktów z 11 partii. To jedyny komplet zwycięstw w historii tego turnieju.&quot;],[&quot;Mat w dwóch ruchach&quot;,&quot;Najkrótsza możliwa partia szachowa trwa dwa ruchy. Białe muszą jednak bardzo pomóc: odsłonić króla pionami f i g. Ten mat nazywa się matem głupca.&quot;],[&quot;Goniec, który skakał&quot;,&quot;W dawnych szachach na miejscu gońca stał słoń, po arabsku al-fil. Przeskakiwał dokładnie o dwa pola po skosie, także nad innymi figurami. Dzisiejszy daleki ruch gońca pojawił się dopiero pod koniec XV wieku.&quot;],[&quot;Figury, które znasz&quot;,&quot;Kształt figur używanych dziś na turniejach zaprojektowano w 1849 roku w Londynie. Wzór zarejestrował Nathaniel Cooke, a nazwę dał mu Howard Staunton, najsłynniejszy wtedy angielski szachista, który podpisywał pudełka.&quot;],[&quot;Kawiarnia mistrzów&quot;,&quot;W XVIII wieku stolicą szachów była paryska Café de la Régence. Grywali tam Philidor, Wolter, Rousseau i Benjamin Franklin. Tam też uczył gry Legall de Kermeur, od którego nazwiska pochodzi ten mat z ofiarą hetmana.&quot;],[&quot;Dlaczego figury są proste&quot;,&quot;Indyjskie i perskie figury przedstawiały ludzi i zwierzęta. W świecie islamu, gdzie unikano takich wizerunków, zastąpiły je proste, abstrakcyjne kształty. W takiej formie szachy dotarły do Europy.&quot;],[&quot;Partia w operze&quot;,&quot;W 1858 roku w loży paryskiej opery Paul Morphy grał przeciw dwóm arystokratom naraz: księciu Brunszwiku i hrabiemu Isouardowi. Wygrał w 17 ruchach, kończąc ofiarą hetmana. To jedna z najsłynniejszych partii w historii.&quot;],[&quot;69 bilionów sposobów&quot;,&quot;Pierwsze pięć ruchów białych i pięć ruchów czarnych można zagrać na 69 352 859 712 417 sposobów. To ponad 69 bilionów różnych początków partii.&quot;],[&quot;Osiem matów głupca&quot;,&quot;Mata w dwóch ruchach można dostać na osiem sposobów. Białe grają pionem f o jedno lub dwa pola i pionem g o dwa pola, w dowolnej kolejności, a czarne otwierają drogę hetmanowi pionem e o jedno lub dwa pola.&quot;],[&quot;Dlaczego akurat 960&quot;,&quot;W szachach Fischera figury na pierwszej linii ustawia się losowo. Gońce muszą stać na różnych kolorach, a król między wieżami. Daje to 4 × 4 × 6 × 10, czyli dokładnie 960 pozycji startowych. To jedna z nich.&quot;],[&quot;32 skoczki w zgodzie&quot;,&quot;Na szachownicy zmieszczą się 32 skoczki, z których żaden nie atakuje innego. Wystarczy postawić je na wszystkich polach jednego koloru. Gońców w takiej zgodzie stanie najwyżej 14, królów 16, a wież i hetmanów po 8.&quot;],[&quot;Nikt nie zna wyniku&quot;,&quot;W 1913 roku matematyk Ernst Zermelo udowodnił, że szachy mają jeden „prawdziwy” wynik przy bezbłędnej grze obu stron: wygrywają białe, wygrywają czarne albo jest remis. Do dziś nikt nie wie, która z tych trzech możliwości jest prawdziwa.&quot;],[&quot;Mistrz świata amator&quot;,&quot;Max Euwe, mistrz świata z lat 1935–1937, nie był zawodowym szachistą. Miał doktorat z matematyki i uczył jej w liceum dla dziewcząt w Amsterdamie. Wiele lat później został prezydentem FIDE.&quot;],[&quot;Garik Weinstein z Baku&quot;,&quot;Garri Kasparow urodził się w 1963 roku w Baku jako Garik Weinstein. Po śmierci ojca przyjął nazwisko matki. W 1985 roku, mając 22 lata, został najmłodszym wtedy mistrzem świata.&quot;],[&quot;Pierwsza arcymistrzyni&quot;,&quot;Gruzinka Nona Gaprindaszwili była mistrzynią świata przez 16 lat, od 1962 do 1978 roku. W 1978 roku jako pierwsza kobieta dostała tytuł arcymistrza, ten sam, o który walczą mężczyźni.&quot;],[&quot;Arcymistrz i pianista&quot;,&quot;Mark Tajmanow był jednocześnie światowej klasy arcymistrzem i koncertującym pianistą. Kiedy w 1971 roku przegrał z Fischerem 0:6, radzieckie władze ukarały go: stracił pensję i prawo do wyjazdów za granicę.&quot;],[&quot;Z Brooklynu po tytuł&quot;,&quot;Maurice Ashley, urodzony na Jamajce i wychowany na Brooklynie, został w 1999 roku pierwszym czarnoskórym arcymistrzem w historii. Potem zasłynął jako komentator i trener szkolnych drużyn z Harlemu.&quot;],[&quot;Osiem minut na ruch&quot;,&quot;Pierwszy program grający w pełne szachy uruchomił w 1957 roku Alex Bernstein na komputerze IBM 704. Maszyna sprawdzała siedem ruchów w każdej pozycji i potrzebowała około ośmiu minut na posunięcie. Grała jak słaby amator.&quot;],[&quot;10 lutego 1996 roku&quot;,&quot;Tego dnia w Filadelfii komputer Deep Blue wygrał partię z Garrim Kasparowem. Po raz pierwszy maszyna pokonała urzędującego mistrza świata w klasycznym tempie. Kasparow szybko się otrząsnął i wygrał cały mecz 4:2.&quot;],[&quot;Cztery godziny nauki&quot;,&quot;W grudniu 2017 roku program AlphaZero dostał tylko zasady gry i zaczął grać sam ze sobą. Po czterech godzinach był silniejszy od Stockfisha, najlepszego wtedy programu. W meczu na 100 partii wygrał 28 razy, zremisował 72 i nie przegrał ani razu.&quot;],[&quot;Kasparow kontra reszta świata&quot;,&quot;W 1999 roku Garri Kasparow zagrał przez internet jedną partię przeciw całemu światu. Ruchy rywali wybierało w głosowaniu ponad 50 tysięcy osób z ponad 75 krajów. Partia trwała cztery miesiące i 62 ruchy, a wygrał Kasparow.&quot;],[&quot;Pierwszy mecz maszyn&quot;,&quot;W latach 1966–1967 odbył się pierwszy mecz między programami komputerowymi. Amerykański program ze Stanfordu grał z radzieckim z Moskwy, a ruchy przesyłano telegrafem. Po dziewięciu miesiącach Moskwa wygrała 3:1.&quot;],[&quot;Wieża zamiast hetmana&quot;,&quot;W 1895 roku w Glasgow hiszpański ksiądz Fernando Saavedra zauważył coś, co umknęło mistrzom. W tej pozycji promocja na hetmana daje tylko pata. Wygrywa podpromocja: pion zamienia się w wieżę. Saavedra zasłynął tym jednym ruchem na zawsze.&quot;],[&quot;Pat nie zawsze był remisem&quot;,&quot;W dawnych szachach arabskich pat oznaczał wygraną. W Anglii w XVII i XVIII wieku było odwrotnie: gracz, który dał pata, przegrywał partię. Remis po pacie stał się powszechną zasadą dopiero w XIX wieku.&quot;],[&quot;Trzy razy ta sama pozycja&quot;,&quot;Do remisu przez powtórzenie nie trzeba trzech takich samych ruchów pod rząd. Wystarczy, że ta sama pozycja pojawi się trzeci raz, choćby w odstępie wielu ruchów. Musi być na ruchu ten sam gracz i muszą obowiązywać te same prawa do roszady i bicia w przelocie.&quot;],[&quot;Mat roszadą&quot;,&quot;Mata można dać każdym rodzajem ruchu: roszadą, biciem w przelocie, a nawet promocją piona na skoczka. Król nie może sam dać szacha, ale może dać mata, gdy swoim ruchem odsłoni atak innej figury.&quot;],[&quot;Kto rusza, ten przegrywa&quot;,&quot;W szachach nie wolno spasować, a czasem każdy ruch pogarsza pozycję. To zugzwang. Tutaj działa w obie strony: kto jest na ruchu, musi odejść królem od swojego piona i przegrywa. Taką pozycję nazywa się trebuszem.&quot;],[&quot;Bogart przy szachownicy&quot;,&quot;Humphrey Bogart był bardzo mocnym amatorem. Zanim został gwiazdą, dorabiał grą na pieniądze w nowojorskich kawiarniach. W 1955 roku zremisował w symultanie z arcymistrzem Samuelem Reshevskym. W „Casablance” jego bohater siedzi nad szachownicą.&quot;],[&quot;Artysta, który wybrał szachy&quot;,&quot;Marcel Duchamp, jeden z najważniejszych artystów XX wieku, w latach 20. niemal porzucił sztukę dla szachów. Grał w reprezentacji Francji na czterech olimpiadach szachowych i napisał książkę o końcówkach pionowych.&quot;],[&quot;Szachowe dzieciństwo&quot;,&quot;Film „Szachowe dzieciństwo” z 1993 roku opowiada prawdziwą historię Josha Waitzkina, cudownego dziecka z Nowego Jorku. Dorosły Waitzkin został mistrzem międzynarodowym, a potem porzucił szachy i zdobył mistrzostwo świata w sztuce walki tai chi.&quot;],[&quot;Szachy u Bonda&quot;,&quot;Film „Pozdrowienia z Rosji” z 1963 roku zaczyna się od turnieju szachowego, w którym złoczyńca Kronsteen efektownie wygrywa partię. Pozycja jest prawie dokładną kopią partii Spasski – Bronstein z 1960 roku. Filmowcy usunęli z niej tylko dwa piony.&quot;],[&quot;Mistrz świata gra żart&quot;,&quot;W marcu 2021 roku Magnus Carlsen i Hikaru Nakamura zagrali w poważnym turnieju internetowym debiut z memów: obaj w drugim ruchu wyszli królem. Potem zaczęli chodzić królami tam i z powrotem i po chwili był remis. Obaj się śmiali, a komentatorzy nie dowierzali.&quot;],[&quot;Złoto w Hamburgu&quot;,&quot;Polska wygrała olimpiadę szachową w Hamburgu w 1930 roku. Grali Rubinstein, Tartakower, Przepiórka, Makarczyk i Frydman. Rubinstein na pierwszej szachownicy zagrał wszystkie 17 partii: wygrał 13, zremisował 4 i nie przegrał żadnej.&quot;],[&quot;Obrona polska&quot;,&quot;Po 1.d4 czarne mogą odpowiedzieć zuchwałym 1…b5. To obrona polska. Opracował ją przed pierwszą wojną światową Aleksander Wagner, mistrz ze Stanisławowa, który sprawdzał ją w partiach korespondencyjnych.&quot;],[&quot;Polak, który zatrzymał Carlsena&quot;,&quot;10 października 2020 roku Jan-Krzysztof Duda z Wieliczki pokonał Magnusa Carlsena w turnieju w Stavanger. Zakończył w ten sposób serię mistrza świata, który nie przegrał partii klasycznej od ponad dwóch lat: przez 125 partii.&quot;],[&quot;Słynny obraz w Poznaniu&quot;,&quot;Jeden z najsłynniejszych obrazów o szachach, „Gra w szachy” Sofonisby Anguissoli z 1555 roku, wisi w Muzeum Narodowym w Poznaniu. Malarka przedstawiła na nim swoje trzy siostry przy szachownicy. Jedna z nich właśnie wygrywa i triumfalnie patrzy na widza.&quot;],[&quot;Mistrz rozwiązywania&quot;,&quot;Polska jest potęgą w rozwiązywaniu zadań szachowych. Piotr Murdzia w latach 2002–2018 zdobył indywidualne mistrzostwo świata w tej dyscyplinie osiem razy. Polska drużyna wygrywała mistrzostwa świata siedem razy z rzędu, od 2009 do 2015 roku.&quot;]]"><h3>Czy wiesz, że…</h3><b>269 ruchów, 20 godzin</b><p>Najdłuższa partia turniejowa w historii to Nikolić – Arsović z Belgradu (1989). Trwała 269 ruchów i ponad 20 godzin, a skończyła się remisem.</p>
+          <button class="more" type="button">Następna ciekawostka</button></div>
+      </div>
+      <p class="also"><a href="/mistrzowie-swiata/">19 mistrzów świata i 7 mistrzyń</a><a href="/slownik/">226 haseł w słowniku</a><a href="/ciekawostki/">240 ciekawostek</a></p>
+    </div>
+    <aside class="ad-place" aria-label="Reklama"></aside>
+  </div>
+</section>
+
+<section class="pocket">
+  <div class="in">
+    <div class="copy">
+      <h2>Mieści się w kieszeni.</h2>
+      <p>Aplikacja na Androida działa bez internetu, pilnuje Twojej serii i przypomina o niej wieczorem.</p>
+      <a class="btn dark" href="https://play.google.com/store/apps/details?id=pl.chessini.app&amp;referrer=utm_source%3Dstrona%26utm_medium%3Dtelefon"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M4 2.6v18.8c0 .5.5.8.9.6L15 12 4.9 2a.6.6 0 0 0-.9.6z" fill="#00C3FF"/><path d="M15 12 4.9 2l12.2 7z" fill="#00F076"/><path d="M15 12 4.9 22l12.2-7z" fill="#FF3A44"/><path d="M17.1 9 15 12l2.1 3 3.5-2a1.2 1.2 0 0 0 0-2z" fill="#FFD400"/></svg><span>Pobierz z Google Play</span></a>
+      <p class="small">Postępy w telefonie i w przeglądarce liczą się osobno.</p>
+    </div>
+    <div class="phones"><img src="/s/phone-puzzle-pl.webp" alt="" loading="lazy" width="585" height="1141"><img src="/s/phone-home-pl.webp" alt="" loading="lazy" width="585" height="1141"><img src="/s/phone-profile-pl.webp" alt="" loading="lazy" width="585" height="1141"></div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="in">
+    <div class="last">
+      <p class="big">Twój ruch.</p>
+      <a class="btn gold" href="/app/?lang=pl">Zagraj w Chessini</a>
+      <a class="btn glass" href="https://play.google.com/store/apps/details?id=pl.chessini.app&amp;referrer=utm_source%3Dstrona%26utm_medium%3Dstopka"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M4 2.6v18.8c0 .5.5.8.9.6L15 12 4.9 2a.6.6 0 0 0-.9.6z" fill="#00C3FF"/><path d="M15 12 4.9 2l12.2 7z" fill="#00F076"/><path d="M15 12 4.9 22l12.2-7z" fill="#FF3A44"/><path d="M17.1 9 15 12l2.1 3 3.5-2a1.2 1.2 0 0 0 0-2z" fill="#FFD400"/></svg><span>Pobierz na Androida</span></a>
+    </div>
+    <div class="cols">
+      <div><h2>Graj i ćwicz</h2>
+        <a href="/app/?go=solve&amp;lang=pl">Zadania szachowe</a><a href="/app/?go=daily&amp;lang=pl">Zadanie dnia</a><a href="/app/?go=play&amp;lang=pl">Gra z botem</a><a href="/app/?go=two&amp;lang=pl">Gra we dwoje</a><a href="/app/?go=analysis&amp;lang=pl">Analiza pozycji</a></div>
+      <div><h2>Ucz się</h2><a href="/nauka/">Lekcje</a><a href="/debiuty/">Debiuty</a><a href="/slownik/">Słownik</a></div>
+      <div><h2>Świat szachów</h2><a href="/aktualnosci/">Aktualności</a><a href="/historia-szachow/">Historia szachów</a><a href="/mistrzowie-swiata/">Mistrzowie świata</a><a href="/ciekawostki/">Ciekawostki</a></div>
+      <div><h2>Chessini</h2>
+        <a href="/terms.html">Regulamin</a><a href="/privacy.html">Polityka prywatności</a><a href="/stockfish/">Stockfish</a><a href="mailto:chessini.support@gmail.com">chessini.support@gmail.com</a></div>
+    </div>
+  </div>
+</footer>
+<script src="/app/shell/ads.js?v=1fdeece9" defer></script>
+<script src="/s/site.js?v=91bbc026" defer></script>
 </body>
 </html>

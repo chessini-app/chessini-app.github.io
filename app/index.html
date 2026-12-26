@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<base href="/app/">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chessini</title>
+<meta name="description" content="Graj w szachy w przeglądarce: zadania, lekcje, boty i analiza partii. Play chess in your browser: puzzles, lessons, bots and game review.">
+<meta name="theme-color" content="#150F2E">
+<link rel="canonical" href="https://chessini-app.github.io/app/">
+<link rel="icon" type="image/png" href="icons/Icon-192.png">
+<link rel="apple-touch-icon" href="icons/Icon-192.png">
+<link rel="manifest" href="manifest.json">
+<link rel="preload" href="shell/night.webp" as="image">
+<link rel="stylesheet" href="shell/shell.css">
+<link rel="stylesheet" href="shell/ads.css">
+<script src="shell/ads.js"></script>
+<script src="shell/shell.js"></script>
+</head>
+<body>
+<a class="skip" href="#stage" data-t="skip"></a>
+<header id="menu">
+  <a class="brand" id="home" href="/"><img src="icons/Icon-192.png" width="44" height="44" alt=""><span>Chessini</span></a>
+  <nav id="groups" aria-label="Menu"></nav>
+  <div class="foot">
+    <button id="lang" type="button"></button>
+    <a id="get" target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=pl.chessini.app&referrer=utm_source%3Dstrona%26utm_medium%3Dgra"></a>
+  </div>
+</header>
+<main id="stage"></main>
+<aside id="side"></aside>
+<div id="wait" role="status">
+  <img src="shell/king.webp" width="150" height="225" alt="">
+  <p data-t="wait"></p>
+  <i><b id="bar"></b></i>
+  <p id="slow" hidden></p>
+</div>
+<noscript>Chessini needs JavaScript. Chessini potrzebuje JavaScriptu.</noscript>
+<script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

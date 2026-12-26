@@ -43,12 +43,21 @@
   (64-bitowe telefony, Android NDK) albo <code>ARCH=armv7-neon</code> (32-bitowe). Plik wynikowy
   <code>stockfish</code> jest w aplikacji pod nazwą <code>libstockfish.so</code>.</p>
 
+  <h2>Wersja w przeglądarce</h2>
+  <p>Chessini na tej stronie używa niezmienionego pliku <code>stockfish-17.1-lite-single</code> z projektu
+  <a href="https://github.com/nmrugg/stockfish.js">Stockfish.js</a> (Stockfish 17.1 dla przeglądarek, Chess.com i Nathan Rugg),
+  też na licencji <a href="/app/stockfish/Copying.txt">GPL-3.0</a>. Działa jako osobny program w tle przeglądarki.
+  Jego kod źródłowy: <a href="https://github.com/nmrugg/stockfish.js/tree/v17.1.0">github.com/nmrugg/stockfish.js</a>.</p>
+
   <h2>English</h2>
   <p>Chessini's “Position analysis” uses the <a href="https://stockfishchess.org/">Stockfish</a> chess engine,
   free software under the <a href="COPYING.txt">GNU GPL v3</a>, run as a separate program. Our build of
   Stockfish 17.1 only uses the small neural network (3.5 MB) and never loads the big one; the network is
   not embedded and the app downloads it from this page on first use. The complete corresponding source
   (with our changes), the patch, and the network are linked above.</p>
+  <p>The browser version uses the unmodified <code>stockfish-17.1-lite-single</code> build from
+  <a href="https://github.com/nmrugg/stockfish.js">Stockfish.js</a> (GPL-3.0), run as a separate program in a web worker;
+  its source code is <a href="https://github.com/nmrugg/stockfish.js/tree/v17.1.0">here</a>.</p>
 
   <p>Pytania: <a href="mailto:chessini.support@gmail.com">chessini.support@gmail.com</a>.</p>
 </main>
