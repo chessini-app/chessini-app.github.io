@@ -289,3 +289,6 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .flat:not(.tall) .b .say, .flat:not(.tall) .d .say { margin-left: var(--pad); }
 .flat:not(.tall) .step:not(.hero) .say { max-width: min(520px, 40vw); }
 .flat .hero .free, .flat .score { display: none; }
+/* The sun is up behind the menu. */
+.dawn:not(.down) .top:not(:has(.open)) .brand { color: #1a1440; }
+@media (min-width: 1241px) { .dawn:not(.down) #links a { color: #1a1440; } }
