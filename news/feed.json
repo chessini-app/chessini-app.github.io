@@ -1,7 +1,28 @@
 {
   "version": 1,
-  "updated": "2026-12-25T06:39:11Z",
+  "updated": "2026-12-26T06:39:22Z",
   "items": [
+    {
+      "id": "sindarov-family-honours",
+      "date": "2026-12-25",
+      "category": "people",
+      "title": {
+        "pl": "Ordery dla mistrza świata, jego mamy i dziadka",
+        "en": "State orders for the World Champion, his mother and his grandfather",
+        "ru": "Ордена чемпиону мира, его маме и дедушке",
+        "hi": "विश्व चैंपियन, उनकी माँ और दादा को राजकीय सम्मान"
+      },
+      "summary": {
+        "pl": "Javokhir Sindarov odebrał w Uzbekistanie order za zdobycie mistrzostwa świata. Odznaczono też jego mamę Hafizę i dziadka Komila, który wcześnie dostrzegł talent wnuka. Oboje dostali nowe ordery jako pierwsi w kraju. Sindarov marzy, żeby kiedyś o tytuł zagrało ze sobą dwóch Uzbeków.",
+        "en": "Javokhir Sindarov received a state order in Uzbekistan for winning the World Championship. His mother Hafiza and his grandfather Komil, who spotted the boy's talent early, were honoured too. Both are the first people in the country to receive two newly created orders. Sindarov dreams of a title match between two Uzbeks one day.",
+        "ru": "Жавохир Синдаров получил в Узбекистане орден за победу в чемпионате мира. Наградили и его маму Хафизу, и дедушку Комила, который рано заметил талант внука. Оба стали первыми в стране обладателями новых орденов. Синдаров мечтает, чтобы однажды за титул сыграли два узбекистанца.",
+        "hi": "विश्व चैंपियनशिप जीतने पर जावोखिर सिंदारोव को उज़्बेकिस्तान में राजकीय सम्मान मिला। उनकी माँ हफ़ीज़ा और दादा कोमिल को भी सम्मानित किया गया, जिन्होंने पोते की प्रतिभा जल्दी पहचान ली थी। दोनों देश में नए बनाए गए सम्मान पाने वाले पहले व्यक्ति हैं। सिंदारोव का सपना है कि एक दिन ख़िताब के लिए दो उज़्बेक खिलाड़ी आमने-सामने हों।"
+      },
+      "source": {
+        "name": "ChessBase India",
+        "url": "https://chessbase.in/news/uzbekistan-president-honours-javokhir-sindarov-and-his-family"
+      }
+    },
     {
       "id": "adewumi-third-gm-norm",
       "date": "2026-12-23",
