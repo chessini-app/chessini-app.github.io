@@ -78,9 +78,38 @@ const film = document.querySelector('.film');
   if (fact) {
     const all = JSON.parse(fact.dataset.facts);
     let k = Math.floor(Date.now() / 864e5) % all.length;
-    const put = () => { fact.querySelector('b').textContent = all[k][0]; fact.querySelector('p').textContent = all[k][1]; };
+    const card = fact.querySelector('.card'), put = () => { fact.querySelector('b').textContent = all[k][0]; fact.querySelector('p').textContent = all[k][1]; };
     put();
-    fact.querySelector('button').addEventListener('click', () => { k = (k + 1) % all.length; put(); });
+    fact.querySelector('button').addEventListener('click', () => { k = (k + 1) % all.length; put(); card.classList.remove('in-new'); void card.offsetWidth; card.classList.add('in-new'); });
+  }
+  // The king through the ages: a tap on a figure tells about its era; they march by once on their own.
+  const march = document.querySelector('.march');
+  if (march) {
+    const eras = $$('li', march), panel = document.querySelector('.age');
+    const show = (li) => {
+      eras.forEach((x) => { x.classList.toggle('is', x === li); x.firstElementChild.ariaCurrent = x === li ? 'true' : null; });
+      const a = li.firstElementChild, words = document.createElement('div'), list = document.createElement('ul'), add = (to, tag, text) => to.appendChild(Object.assign(document.createElement(tag), { textContent: text }));
+      add(words, 'h3', a.querySelector('b').textContent);
+      add(words, 'p', a.querySelector('span').textContent);
+      for (const [title, hook, id] of JSON.parse(a.dataset.more)) {
+        const link = add(add(list, 'li', ''), 'a', '');
+        link.href = `${a.pathname}#${id}`;
+        add(link, 'b', title);
+        add(link, 'span', hook);
+      }
+      panel.style.setProperty('--c', li.style.getPropertyValue('--c'));
+      panel.replaceChildren(words, list);
+    };
+    let timer;
+    march.classList.add('on');
+    eras.forEach((li) => { li.firstElementChild.setAttribute('role', 'button'); li.addEventListener('click', (e) => { e.preventDefault(); clearInterval(timer); show(li); }); });
+    show(eras[0]);
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) new IntersectionObserver((seen, eye) => {
+      if (!seen.some((x) => x.isIntersecting)) return;
+      eye.disconnect();
+      let k = 0;
+      timer = setInterval(() => { show(eras[++k]); if (k === eras.length - 1) clearInterval(timer); }, 620);
+    }, { threshold: .8 }).observe(march);
   }
   // Fresh news: the pages are built now and then, the list comes in every day.
   const lang = pl ? 'pl' : 'en', day = (d) => new Date(d).toLocaleDateString(pl ? 'pl' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
@@ -90,9 +119,13 @@ const film = document.querySelector('.film');
     fetch('/news/feed.json').then((r) => r.json()).then(({ items }) => {
       if (small) {
         small.replaceChildren(...items.slice(0, 3).map((n) => {
-          const li = make('li'), a = make('a');
+          const li = make('li'), a = make('a'), i = make('i'), words = make('span');
+          const kind = ['tournament', 'worldchampionship', 'people', 'curiosity', 'records', 'online', 'poland'].includes(n.category) ? n.category : 'other';
+          li.className = `c-${kind}`;
+          i.append(Object.assign(new Image(400, 400), { src: `/s/t/n-${kind}.webp`, alt: '' }));
           a.href = `${pl ? '/aktualnosci/' : '/en/news/'}#${n.id}`;
-          a.append(Object.assign(make('time', new Date(n.date).toLocaleDateString(pl ? 'pl' : 'en-GB', { day: 'numeric', month: 'long' })), { dateTime: n.date }), make('b', n.title[lang]));
+          words.append(Object.assign(make('time', new Date(n.date).toLocaleDateString(pl ? 'pl' : 'en-GB', { day: 'numeric', month: 'long' })), { dateTime: n.date }), make('b', n.title[lang]));
+          a.append(i, words);
           li.append(a);
           return li;
         }));
