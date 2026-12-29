@@ -16,7 +16,7 @@
     lang: ['English', 'Polski'],
   };
   const groups = [
-    ['rook', 'Graj', 'Play', [['play', 'Z botem', 'Against a bot'], ['two', 'We dwoje', 'Two players'], ['climb', 'Wyprawa na szczyt', 'Climb to the summit'], ['blind', 'Niewidzialne szachy', 'Invisible chess'], ['twin', 'Twój bliźniak', 'Your twin']]],
+    ['rook', 'Graj', 'Play', [['play', 'Z botem', 'Against a bot'], ['two', 'We dwoje', 'Two players'], ['climb', 'Wyprawa na szczyt', 'Climb to the summit'], ['blind', 'Niewidzialne szachy', 'Invisible chess'], ['twin', 'Pokonaj swojego klona', 'Beat your clone']]],
     ['queen', 'Zadania', 'Puzzles', [['solve', 'Rozwiązuj', 'Solve'], ['daily', 'Zadanie dnia', 'Daily puzzle'], ['timed', 'Na czas', 'Timed'], ['sprint', 'Sprint', 'Sprint'], ['mistakes', 'Moje błędy', 'My mistakes'], ['weak', 'Słabe strony', 'Weak spots']]],
     ['bishop', 'Nauka', 'Learn', [['course-first_steps', 'Pierwsze kroki', 'First steps'], ['course-tactics', 'Taktyka', 'Tactics'], ['course-strategy', 'Strategia', 'Strategy'], ['course-openings', 'Debiuty', 'Openings'], ['course-master', 'Zaawansowane', 'Advanced'], ['coach', 'Twój trener', 'Your coach'], ['squares', 'Pola szachownicy', 'Board squares']]],
     ['knight', 'Analiza', 'Analysis', [['analysis', 'Analiza pozycji', 'Position analysis'], ['screenshot', 'Ze zrzutu ekranu', 'From a screenshot'], ['mygames', 'Moje partie', 'My games'], ['notes', 'Notatki', 'Notes']]],
