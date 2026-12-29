@@ -1,7 +1,112 @@
 {
   "version": 1,
-  "updated": "2026-12-26T06:39:22Z",
+  "updated": "2026-12-29T06:39:43Z",
   "items": [
+    {
+      "id": "world-rapid-2026-pranav",
+      "date": "2026-12-28",
+      "category": "worldchampionship",
+      "important": true,
+      "title": {
+        "pl": "Sensacja w Stambule: Pranav Venkatesh mistrzem świata w szachach szybkich",
+        "en": "Surprise in Istanbul: Pranav Venkatesh is the World Rapid Champion",
+        "ru": "Сенсация в Стамбуле: новый чемпион мира по рапиду Пранав Венкатеш",
+        "hi": "इस्तांबुल में बड़ा उलटफेर: प्रणव वेंकटेश बने विश्व रैपिड चैंपियन"
+      },
+      "summary": {
+        "pl": "20-letni Pranav Venkatesh z Indii zaczynał jako 45. na liście startowej, a skończył ze złotem i 10 punktami w 13 partiach, bez żadnej porażki. W ostatniej rundzie pokonał Praggnanandhaę. Magnus Carlsen miał wtedy wygraną pozycję z Abdusattorovem, ale tylko zremisował i zajął drugie miejsce. Trzeci był Alexey Sarana.",
+        "en": "Pranav Venkatesh, 20, from India started as the 45th seed and finished with gold and 10 points in 13 games, without a single loss. In the last round he beat Praggnanandhaa. Magnus Carlsen had a winning position against Abdusattorov at that moment but only drew and took second place. Alexey Sarana came third.",
+        "ru": "20-летний индиец Пранав Венкатеш начинал турнир 45-м номером посева, а закончил с золотом: 10 очков в 13 партиях и ни одного поражения. В последнем туре он обыграл Прагнанандху. Магнус Карлсен имел выигранную позицию против Абдусатторова, но лишь сыграл вничью и занял второе место. Третьим стал Алексей Сарана.",
+        "hi": "भारत के 20 साल के प्रणव वेंकटेश 45वीं वरीयता से शुरू हुए और 13 बाज़ियों में 10 अंक लेकर, बिना कोई बाज़ी हारे, चैंपियन बने। आख़िरी राउंड में उन्होंने प्रज्ञानानंदा को हराया। मैग्नस कार्लसन अब्दुसत्तोरोव के ख़िलाफ़ जीती हुई स्थिति में थे, पर ड्रॉ ही कर सके और दूसरे स्थान पर रहे। अलेक्सी साराना तीसरे रहे।"
+      },
+      "source": {
+        "name": "FIDE",
+        "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/"
+      }
+    },
+    {
+      "id": "world-rapid-2026-lei-tingjie",
+      "date": "2026-12-28",
+      "category": "worldchampionship",
+      "title": {
+        "pl": "Lei Tingjie mistrzynią świata w szachach szybkich",
+        "en": "Lei Tingjie is the Women's World Rapid Champion",
+        "ru": "Лэй Тинцзе стала чемпионкой мира по рапиду",
+        "hi": "लेई टिंगजी बनीं महिला विश्व रैपिड चैंपियन"
+      },
+      "summary": {
+        "pl": "O tytule zdecydowała ostatnia partia. Kateryna Lagno potrzebowała remisu, ale broniąc trudnej pozycji, przekroczyła czas i przegrała z Lei Tingjie. Chinka zdobyła 9 punktów w 11 partiach, a na początku turnieju przegrała. Brąz wywalczyła Mariya Muzychuk.",
+        "en": "The very last game decided the title. Kateryna Lagno needed only a draw, but while defending a difficult position she ran out of time and lost to Lei Tingjie. The Chinese player scored 9 points in 11 games after losing at the start. Mariya Muzychuk took bronze.",
+        "ru": "Судьбу титула решила последняя партия. Катерине Лагно хватало ничьей, но, защищая трудную позицию, она просрочила время и проиграла Лэй Тинцзе. Китаянка набрала 9 очков в 11 партиях, хотя начала турнир с поражения. Бронза досталась Марии Музычук.",
+        "hi": "ख़िताब का फ़ैसला आख़िरी बाज़ी में हुआ। कैटरीना लाग्नो को सिर्फ़ ड्रॉ चाहिए था, पर मुश्किल स्थिति बचाते हुए उनका समय ख़त्म हो गया और वे लेई टिंगजी से हार गईं। चीन की लेई ने शुरुआत में हारने के बाद भी 11 बाज़ियों में 9 अंक बनाए। कांस्य पदक मारिया मुज़िचुक को मिला।"
+      },
+      "source": {
+        "name": "ChessBase",
+        "url": "https://en.chessbase.com/post/world-rapid-blitz-2026-women-3"
+      }
+    },
+    {
+      "id": "sarana-dubov-queen-sacrifice",
+      "date": "2026-12-28",
+      "category": "curiosity",
+      "title": {
+        "pl": "Oddał hetmana i dał mata: tak Sarana wywalczył brąz",
+        "en": "He gave up his queen and mated: how Sarana won bronze",
+        "ru": "Отдал ферзя и поставил мат: так Сарана взял бронзу",
+        "hi": "वज़ीर देकर मात: ऐसे साराना ने कांस्य जीता"
+      },
+      "summary": {
+        "pl": "W ostatniej rundzie mistrzostw świata w szachach szybkich Alexey Sarana poświęcił hetmana, a potem jeszcze wieżę. Daniil Dubov pozwolił mu dokończyć kombinację na szachownicy i dostał mata. To zwycięstwo dało Saranie trzecie miejsce.",
+        "en": "In the last round of the World Rapid Championship Alexey Sarana sacrificed his queen and then a rook as well. Daniil Dubov let him finish the combination on the board and was mated. The win gave Sarana third place.",
+        "ru": "В последнем туре чемпионата мира по рапиду Алексей Сарана пожертвовал ферзя, а затем ещё и ладью. Даниил Дубов позволил довести комбинацию до конца и получил мат на доске. Эта победа принесла Саране третье место.",
+        "hi": "विश्व रैपिड चैंपियनशिप के आख़िरी राउंड में अलेक्सी साराना ने पहले वज़ीर और फिर एक हाथी भी क़ुर्बान किया। दानिल दुबोव ने उन्हें संयोजन बोर्ड पर पूरा करने दिया और मात खाई। इस जीत से साराना को तीसरा स्थान मिला।"
+      },
+      "source": {
+        "name": "FIDE",
+        "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/"
+      },
+      "fen": "5r1k/1p1R2b1/6Pp/2p4P/pqP1B3/1r3P2/1P1Q2R1/1K6 w - - 5 32",
+      "moves": [
+        "Qxh6+",
+        "Bxh6",
+        "Rh7+",
+        "Kg8",
+        "Bd5+",
+        "Rf7",
+        "gxf7+",
+        "Kxh7",
+        "Be4+",
+        "Kh8",
+        "Rg8#"
+      ],
+      "caption": {
+        "pl": "Białe zaczynają i dają mata w 6 ruchach.",
+        "en": "White moves and mates in 6.",
+        "ru": "Белые начинают и ставят мат в 6 ходов.",
+        "hi": "सफ़ेद की चाल: 6 चालों में मात।"
+      }
+    },
+    {
+      "id": "olympiad-2030-astana",
+      "date": "2026-12-27",
+      "category": "tournament",
+      "title": {
+        "pl": "Olimpiada szachowa 2030 odbędzie się w Astanie",
+        "en": "Astana will host the 2030 Chess Olympiad",
+        "ru": "Шахматная олимпиада 2030 года пройдёт в Астане",
+        "hi": "2030 का शतरंज ओलंपियाड अस्ताना में होगा"
+      },
+      "summary": {
+        "pl": "Stolica Kazachstanu zorganizuje 48. olimpiadę szachową, czyli największy turniej drużyn narodowych. Za Astaną zagłosowało 113 federacji, przeciw było 48. Miasto przyjmie też olimpiadę szachistów z niepełnosprawnościami.",
+        "en": "The capital of Kazakhstan will host the 48th Chess Olympiad, the biggest event for national teams. 113 federations voted for Astana and 48 against. The city will also host the Olympiad for People with Disabilities.",
+        "ru": "Столица Казахстана примет 48-ю шахматную олимпиаду, крупнейший турнир национальных команд. За Астану проголосовали 113 федераций, против 48. Город примет и олимпиаду для людей с инвалидностью.",
+        "hi": "कज़ाख़स्तान की राजधानी 48वें शतरंज ओलंपियाड की मेज़बानी करेगी, जो राष्ट्रीय टीमों का सबसे बड़ा टूर्नामेंट है। अस्ताना के पक्ष में 113 और विरोध में 48 संघों ने वोट दिया। यहीं दिव्यांग खिलाड़ियों का ओलंपियाड भी होगा।"
+      },
+      "source": {
+        "name": "FIDE",
+        "url": "https://www.fide.com/astana-to-host-the-2030-fide-chess-olympiad/"
+      }
+    },
     {
       "id": "sindarov-family-honours",
       "date": "2026-12-25",
@@ -351,69 +456,6 @@
       "source": {
         "name": "ChessBase",
         "url": "https://en.chessbase.com/post/london-chess-classic-2026-9"
-      }
-    },
-    {
-      "id": "fide-december-ratings",
-      "date": "2026-12-01",
-      "category": "people",
-      "title": {
-        "pl": "Ranking FIDE na grudzień: Carlsen traci 19 punktów",
-        "en": "December FIDE ratings: Carlsen drops 19 points",
-        "ru": "Рейтинг ФИДЕ на декабрь: Карлсен потерял 19 пунктов",
-        "hi": "दिसंबर की फ़िडे रेटिंग: कार्लसन के 19 अंक घटे"
-      },
-      "summary": {
-        "pl": "Magnus Carlsen nadal prowadzi, ale z rankingiem 2804, najniższym od listopada 2010 roku. Na drugie miejsce wrócił Fabiano Caruana (2792), tyle samo ma Hikaru Nakamura. Javokhir Sindarov jest czwarty (2782), a Wei Yi piąty (2758). Carlsen stracił punkty w Budapeszcie, w turnieju Total Chess.",
-        "en": "Magnus Carlsen is still number one, but at 2804, his lowest rating since November 2010. Fabiano Caruana is back in second place (2792), level with Hikaru Nakamura. Javokhir Sindarov is fourth (2782) and Wei Yi fifth (2758). Carlsen lost his points at the Total Chess event in Budapest.",
-        "ru": "Магнус Карлсен по-прежнему первый, но с рейтингом 2804, самым низким для него с ноября 2010 года. На второе место вернулся Фабиано Каруана (2792), столько же у Хикару Накамуры. Жавохир Синдаров четвёртый (2782), Вэй И пятый (2758). Карлсен потерял пункты в Будапеште, на турнире Total Chess.",
-        "hi": "मैग्नस कार्लसन अब भी पहले नंबर पर हैं, लेकिन 2804 की रेटिंग के साथ, जो नवंबर 2010 के बाद उनकी सबसे कम रेटिंग है। फैबियानो कारुआना दूसरे नंबर पर लौट आए हैं (2792), हिकारू नाकामुरा की रेटिंग भी इतनी ही है। जावोखिर सिंदारोव चौथे हैं (2782) और वेई यी पाँचवें (2758)। कार्लसन के अंक बुडापेस्ट के टोटल चेस टूर्नामेंट में घटे।"
-      },
-      "source": {
-        "name": "FIDE",
-        "url": "https://www.fide.com/fide-december-2026-rating-list-published/"
-      }
-    },
-    {
-      "id": "world-junior-vaz",
-      "date": "2026-11-28",
-      "category": "records",
-      "title": {
-        "pl": "15-letni Ethan Vaz najmłodszym mistrzem świata juniorów",
-        "en": "Ethan Vaz, 15, is the youngest World Junior Champion",
-        "ru": "15-летний Итан Ваз стал самым юным чемпионом мира среди юниоров",
-        "hi": "15 साल के ईथन वाज़ सबसे युवा विश्व जूनियर चैंपियन"
-      },
-      "summary": {
-        "pl": "Ethan Vaz z Indii wygrał w Caracas mistrzostwa świata do lat 20 z wynikiem 9 z 11. Ma 15 lat i żaden mistrz świata juniorów nie był młodszy. Wśród juniorek zwyciężyła jego rodaczka Savitha Shri (9,5 z 11), więc oba tytuły pojechały do Indii.",
-        "en": "Ethan Vaz of India won the World Junior (under 20) Championship in Caracas with 9 out of 11. He is 15, and no World Junior Champion has been younger. His compatriot Savitha Shri won the girls' event (9.5 out of 11), so both titles went to India.",
-        "ru": "Итан Ваз из Индии выиграл в Каракасе чемпионат мира до 20 лет с результатом 9 из 11. Ему 15 лет, и моложе чемпионов мира среди юниоров ещё не было. Среди девушек победила его соотечественница Савита Шри (9,5 из 11), так что оба титула уехали в Индию.",
-        "hi": "भारत के ईथन वाज़ ने काराकास में 11 में से 9 अंक लेकर विश्व जूनियर (अंडर-20) चैंपियनशिप जीती। वे 15 साल के हैं और उनसे कम उम्र का विश्व जूनियर चैंपियन पहले कभी नहीं हुआ। लड़कियों के वर्ग में भारत की ही सविता श्री जीतीं (11 में से 9.5), यानी दोनों ख़िताब भारत आए।"
-      },
-      "source": {
-        "name": "ChessBase India",
-        "url": "https://chessbase.in/news/ethan-vaz-and-savitha-shri-win-historic-double-gold-at-world-junior-championship-2026"
-      }
-    },
-    {
-      "id": "total-chess-firouzja",
-      "date": "2026-11-20",
-      "category": "tournament",
-      "title": {
-        "pl": "Alireza Firouzja wygrywa pierwszy turniej Total Chess",
-        "en": "Alireza Firouzja wins the first Total Chess event",
-        "ru": "Алиреза Фируджа выиграл первый турнир Total Chess",
-        "hi": "अलीरेज़ा फ़िरूज़ा ने पहला टोटल चेस टूर्नामेंट जीता"
-      },
-      "summary": {
-        "pl": "W Budapeszcie rozegrano próbny turniej nowego cyklu Total Chess, w którym gra się partie o różnych tempach. W finale Firouzja zremisował czarnymi partię armagedon z Anishem Girim, a remis dawał mu zwycięstwo. Trzeci był Fabiano Caruana, a czwarty Maxime Vachier-Lagrave.",
-        "en": "Budapest hosted the pilot event of the new Total Chess tour, where games are played at several time controls. In the final Firouzja drew the Armageddon game with Black against Anish Giri, and a draw was enough for him to win. Fabiano Caruana finished third and Maxime Vachier-Lagrave fourth.",
-        "ru": "В Будапеште прошёл пробный турнир новой серии Total Chess, где играют партии с разным контролем времени. В финале Фируджа сделал чёрными ничью в армагеддоне с Анишем Гири, а ничья приносила ему победу. Третьим стал Фабиано Каруана, четвёртым Максим Вашье-Лаграв.",
-        "hi": "बुडापेस्ट में नई टोटल चेस सीरीज़ का पायलट टूर्नामेंट खेला गया, जिसमें अलग-अलग टाइम कंट्रोल की बाज़ियाँ होती हैं। फ़ाइनल में फ़िरूज़ा ने अनीश गिरी के ख़िलाफ़ काले मोहरों से आर्मागेडन बाज़ी ड्रॉ की, और ड्रॉ ही उनकी जीत के लिए काफ़ी था। फैबियानो कारुआना तीसरे और मैक्सिम वाशिए-लाग्राव चौथे रहे।"
-      },
-      "source": {
-        "name": "ChessBase",
-        "url": "https://en.chessbase.com/post/total-chess-budapest-2026-ko-4"
       }
     }
   ]
