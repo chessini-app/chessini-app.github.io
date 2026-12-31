@@ -1,7 +1,50 @@
 {
   "version": 1,
-  "updated": "2026-12-29T06:39:43Z",
+  "updated": "2026-12-31T06:39:15Z",
   "items": [
+    {
+      "id": "world-blitz-2026-carlsen",
+      "date": "2026-12-30",
+      "category": "worldchampionship",
+      "important": true,
+      "title": {
+        "pl": "Magnus Carlsen po raz dziesiąty mistrzem świata w szachach błyskawicznych",
+        "en": "Magnus Carlsen is World Blitz Champion for the tenth time",
+        "ru": "Магнус Карлсен в десятый раз стал чемпионом мира по блицу",
+        "hi": "मैग्नस कार्लसन दसवीं बार बने विश्व ब्लिट्ज़ चैंपियन"
+      },
+      "summary": {
+        "pl": "W finale w Stambule Carlsen pokonał 18-letniego Ediza Gurela z Turcji 2,5 do 0,5. To jego piąty z rzędu tytuł w szachach błyskawicznych. Najtrudniej było w półfinale: cztery remisy z Yu Yangyi i dopiero wygrana dogrywka dała mu awans. Eliminacje wygrał Hans Niemann, ale odpadł z Gurelem.",
+        "en": "In the final in Istanbul Carlsen beat 18-year-old Ediz Gurel of Türkiye 2.5 to 0.5. It is his fifth blitz title in a row. The semifinal was the hardest part: four draws with Yu Yangyi, and only a win in the tiebreak took him through. Hans Niemann won the qualifying stage but lost to Gurel.",
+        "ru": "В финале в Стамбуле Карлсен обыграл 18-летнего турка Эдиза Гюреля со счётом 2,5:0,5. Это его пятый титул в блице подряд. Труднее всего пришлось в полуфинале: четыре ничьи с Юй Янъи, и только победа в дополнительной партии вывела его дальше. Отборочный этап выиграл Ханс Ниманн, но уступил Гюрелю.",
+        "hi": "इस्तांबुल के फ़ाइनल में कार्लसन ने तुर्की के 18 साल के एदिज़ गुरेल को 2.5-0.5 से हराया। ब्लिट्ज़ में यह उनका लगातार पाँचवाँ ख़िताब है। सबसे कठिन सेमीफ़ाइनल रहा: यू यांगयी के साथ चार ड्रॉ के बाद टाईब्रेक जीतकर ही वे आगे बढ़े। शुरुआती चरण हैंस नीमन ने जीता था, पर वे गुरेल से हार गए।"
+      },
+      "source": {
+        "name": "FIDE",
+        "url": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/"
+      }
+    },
+    {
+      "id": "world-blitz-2026-bodhana",
+      "date": "2026-12-30",
+      "category": "people",
+      "title": {
+        "pl": "11-letnia Bodhana Sivanandan wicemistrzynią świata w szachach błyskawicznych",
+        "en": "Bodhana Sivanandan, 11, takes silver at the Women's World Blitz",
+        "ru": "11-летняя Бодхана Сиванандан взяла серебро чемпионата мира по блицу",
+        "hi": "11 साल की बोधना शिवानंदन ने महिला विश्व ब्लिट्ज़ में रजत जीता"
+      },
+      "summary": {
+        "pl": "Reprezentantka Anglii ma 11 lat i doszła aż do finału mistrzostw świata kobiet. W półfinale wygrała z Lu Miaoyi 2,5 do 0,5. W finale lepsza była Zhu Jiner z Chin, która wygrała 3 do 1 i zdobyła swój pierwszy tytuł mistrzyni świata w szachach błyskawicznych.",
+        "en": "England's Bodhana Sivanandan is 11 and made it all the way to the final of the Women's World Championship. In the semifinal she beat Lu Miaoyi 2.5 to 0.5. In the final China's Zhu Jiner was stronger, winning 3 to 1 for her first world blitz title.",
+        "ru": "Англичанке Бодхане Сиванандан 11 лет, и она дошла до финала чемпионата мира среди женщин. В полуфинале она победила Лу Мяои со счётом 2,5:0,5. В финале сильнее оказалась китаянка Чжу Цзинер: она выиграла 3:1 и завоевала свой первый титул чемпионки мира по блицу.",
+        "hi": "इंग्लैंड की बोधना शिवानंदन सिर्फ़ 11 साल की हैं और महिला विश्व चैंपियनशिप के फ़ाइनल तक पहुँचीं। सेमीफ़ाइनल में उन्होंने लू मियाओयी को 2.5-0.5 से हराया। फ़ाइनल में चीन की झू जिनर बेहतर रहीं और 3-1 से जीतकर पहली बार विश्व ब्लिट्ज़ चैंपियन बनीं।"
+      },
+      "source": {
+        "name": "ChessBase India",
+        "url": "https://chessbase.in/news/fide-world-blitz-championship-2026-day-2-report"
+      }
+    },
     {
       "id": "world-rapid-2026-pranav",
       "date": "2026-12-28",
@@ -147,28 +190,6 @@
       "source": {
         "name": "FIDE",
         "url": "https://www.fide.com/2026-north-american-junior-championship/"
-      }
-    },
-    {
-      "id": "wrb-istanbul-preview",
-      "date": "2026-12-22",
-      "category": "tournament",
-      "important": true,
-      "title": {
-        "pl": "Stambuł czeka na mistrzostwa świata w szachach szybkich i błyskawicznych",
-        "en": "Istanbul gets ready for the World Rapid and Blitz Championships",
-        "ru": "Стамбул ждёт чемпионаты мира по рапиду и блицу",
-        "hi": "इस्तांबुल में विश्व रैपिड और ब्लिट्ज़ चैंपियनशिप की तैयारी"
-      },
-      "summary": {
-        "pl": "Od 26 do 30 grudnia w Stambule najlepsi zagrają o cztery tytuły: w szachach szybkich i błyskawicznych, w turnieju otwartym i kobiet. Magnus Carlsen broni obu tytułów. Na liście zgłoszonych są też Fabiano Caruana i Jan-Krzysztof Duda.",
-        "en": "From 26 to 30 December the best players meet in Istanbul to fight for four titles: rapid and blitz, open and women's. Magnus Carlsen defends both of his titles. Fabiano Caruana and Poland's Jan-Krzysztof Duda are on the list of registered players too.",
-        "ru": "С 26 по 30 декабря сильнейшие шахматисты разыграют в Стамбуле четыре титула: в рапиде и блице, в открытом и женском турнирах. Магнус Карлсен защищает оба титула. В списке заявленных есть также Фабиано Каруана и поляк Ян-Кшиштоф Дуда.",
-        "hi": "26 से 30 दिसंबर तक इस्तांबुल में दुनिया के सबसे अच्छे खिलाड़ी चार ख़िताबों के लिए खेलेंगे: रैपिड और ब्लिट्ज़, ओपन और महिला वर्ग में। मैग्नस कार्लसन अपने दोनों ख़िताब बचाने उतरेंगे। पंजीकृत खिलाड़ियों में फैबियानो कारुआना और पोलैंड के यान-क्शिश्तोफ़ डूडा भी हैं।"
-      },
-      "source": {
-        "name": "FIDE",
-        "url": "https://www.fide.com/istanbul-prepares-for-a-spectacular-end-to-the-chess-year/"
       }
     },
     {
@@ -435,27 +456,6 @@
       "source": {
         "name": "FIDE",
         "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-11-gukesh-grinds-out-his-first-win-in-the-match/"
-      }
-    },
-    {
-      "id": "london-classic-abdusattorov",
-      "date": "2026-12-04",
-      "category": "tournament",
-      "title": {
-        "pl": "Abdusattorov znów wygrywa London Chess Classic",
-        "en": "Abdusattorov wins the London Chess Classic again",
-        "ru": "Абдусатторов снова выиграл London Chess Classic",
-        "hi": "अब्दुसत्तोरोव ने फिर जीता लंदन चेस क्लासिक"
-      },
-      "summary": {
-        "pl": "Nodirbek Abdusattorov obronił tytuł w londyńskim turnieju. Zdobył 7 punktów w 9 partiach. Drugi był Ihor Samunenkov z 6 punktami, a trzeci Levon Aronian z 5,5.",
-        "en": "Nodirbek Abdusattorov defended his title in London. He scored 7 points from 9 games. Ihor Samunenkov was second with 6 points and Levon Aronian third with 5.5.",
-        "ru": "Нодирбек Абдусатторов защитил титул на лондонском турнире. Он набрал 7 очков из 9. Вторым стал Игорь Самуненков с 6 очками, третьим Левон Аронян с 5,5.",
-        "hi": "नोदिरबेक अब्दुसत्तोरोव ने लंदन में अपना ख़िताब बचा लिया। उन्होंने 9 में से 7 अंक बनाए। इहोर सामुनेनकोव 6 अंकों के साथ दूसरे और लेवोन अरोनियन 5.5 अंकों के साथ तीसरे रहे।"
-      },
-      "source": {
-        "name": "ChessBase",
-        "url": "https://en.chessbase.com/post/london-chess-classic-2026-9"
       }
     }
   ]
