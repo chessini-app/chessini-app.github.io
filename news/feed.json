@@ -1,7 +1,28 @@
 {
   "version": 1,
-  "updated": "2026-12-31T06:39:15Z",
+  "updated": "2027-01-01T06:39:12Z",
   "items": [
+    {
+      "id": "fide-january-2027-ratings",
+      "date": "2027-01-01",
+      "category": "people",
+      "title": {
+        "pl": "Nowa lista FIDE: Carlsen zaczyna rok na czele, Duda dwunasty",
+        "en": "New FIDE list: Carlsen starts the year at number one",
+        "ru": "Новый рейтинг ФИДЕ: Карлсен начинает год первым",
+        "hi": "नई FIDE सूची: कार्लसन साल की शुरुआत पहले स्थान से करते हैं"
+      },
+      "summary": {
+        "pl": "Magnus Carlsen ma 2804 punkty. Za nim są Fabiano Caruana i Hikaru Nakamura, obaj z wynikiem 2792, a mistrz świata Javokhir Sindarov jest czwarty. Najwyżej z Polaków stoi Jan-Krzysztof Duda: 2740 i 12. miejsce. Wśród juniorów prowadzi Yagiz Kaan Erdogmus z Turcji, a wśród kobiet Hou Yifan.",
+        "en": "Magnus Carlsen is on 2804. Behind him are Fabiano Caruana and Hikaru Nakamura, both on 2792, and World Champion Javokhir Sindarov is fourth. Yagiz Kaan Erdogmus of Türkiye leads the juniors with 2719, and Hou Yifan of China leads the women with 2594.",
+        "ru": "У Магнуса Карлсена 2804 пункта. За ним идут Фабиано Каруана и Хикару Накамура, у обоих по 2792, а чемпион мира Жавохир Синдаров четвёртый. Среди юниоров лидирует турок Ягыз Каан Эрдогмуш с 2719, среди женщин первая китаянка Хоу Ифань с 2594.",
+        "hi": "मैग्नस कार्लसन के 2804 अंक हैं। उनके पीछे फैबियानो कारुआना और हिकारू नाकामुरा हैं, दोनों 2792 पर, और विश्व चैंपियन जावोखिर सिंदारोव चौथे हैं। जूनियर में तुर्की के यागिज़ कान एर्दोगमुश 2719 के साथ और महिलाओं में चीन की होउ यिफ़ान 2594 के साथ सबसे आगे हैं।"
+      },
+      "source": {
+        "name": "FIDE",
+        "url": "https://ratings.fide.com/top_lists.phtml"
+      }
+    },
     {
       "id": "world-blitz-2026-carlsen",
       "date": "2026-12-30",
@@ -435,27 +456,6 @@
         "en": "The opening of this game: the Petrov Defence.",
         "ru": "Дебют этой партии: русская партия.",
         "hi": "इस बाज़ी की ओपनिंग: पेत्रोव डिफ़ेंस।"
-      }
-    },
-    {
-      "id": "wc-game-11",
-      "date": "2026-12-07",
-      "category": "worldchampionship",
-      "title": {
-        "pl": "11. partia: pierwsza wygrana Gukesha",
-        "en": "Game 11: Gukesh scores his first win",
-        "ru": "11-я партия: первая победа Гукеша",
-        "hi": "11वीं बाज़ी: गुकेश की पहली जीत"
-      },
-      "summary": {
-        "pl": "Gukesh Dommaraju wygrał czarnymi 11. partię meczu w Genewie. Była to jego pierwsza wygrana w tym meczu. Rozstrzygnęła ją końcówka wieżowa, a partia trwała 68 ruchów.",
-        "en": "Gukesh Dommaraju won game 11 of the match in Geneva with Black. It was his first win of the match. A rook endgame decided it, and the game lasted 68 moves.",
-        "ru": "Гукеш Доммараджу выиграл чёрными 11-ю партию матча в Женеве. Это была его первая победа в матче. Всё решилось в ладейном эндшпиле, партия продолжалась 68 ходов.",
-        "hi": "गुकेश डोम्माराजू ने जिनेवा में मैच की 11वीं बाज़ी काले मोहरों से जीती। इस मैच में यह उनकी पहली जीत थी। फ़ैसला हाथी के एंडगेम में हुआ और बाज़ी 68 चालों तक चली।"
-      },
-      "source": {
-        "name": "FIDE",
-        "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-11-gukesh-grinds-out-his-first-win-in-the-match/"
       }
     }
   ]
