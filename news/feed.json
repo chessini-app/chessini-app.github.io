@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2027-01-01T06:39:12Z",
+  "updated": "2027-01-02T06:39:03Z",
   "items": [
     {
       "id": "fide-january-2027-ratings",
@@ -21,6 +21,27 @@
       "source": {
         "name": "FIDE",
         "url": "https://ratings.fide.com/top_lists.phtml"
+      }
+    },
+    {
+      "id": "kenya-champion-manyeki",
+      "date": "2026-12-31",
+      "category": "people",
+      "title": {
+        "pl": "11-latek mistrzem Kenii. W nagrodę dostał samochód",
+        "en": "An 11-year-old is the champion of Kenya, and his prize is a car",
+        "ru": "11-летний мальчик стал чемпионом Кении и получил в награду машину",
+        "hi": "11 साल का बच्चा बना केन्या का चैंपियन, इनाम में मिली कार"
+      },
+      "summary": {
+        "pl": "Nathaniel Manyeki wygrał w Nairobi mistrzostwa Kenii dorosłych i wyprzedził obrońcę tytułu Jadona Simiyu. O wszystkim zdecydowała ostatnia runda. Wśród kobiet najlepsza była 15-letnia Elizabeth Cassidy Maina, która zapewniła sobie złoto dwie rundy przed końcem. Oboje dostali nowe samochody, choć na prawo jazdy muszą jeszcze poczekać.",
+        "en": "Nathaniel Manyeki won the Kenyan national championship in Nairobi ahead of defending champion Jadon Simiyu. It all came down to the last round. Elizabeth Cassidy Maina, 15, won the women's title with two rounds to spare. Both received brand-new cars, though they still have to wait for a driving licence.",
+        "ru": "Натаниэль Маньеки выиграл в Найроби взрослый чемпионат Кении и опередил прошлогоднего победителя Джейдона Симию. Всё решил последний тур. У женщин победила 15-летняя Элизабет Кэссиди Майна: она обеспечила себе золото за два тура до конца. Оба получили новые машины, хотя водительских прав им ещё придётся подождать.",
+        "hi": "नथानिएल मान्येकी ने नैरोबी में केन्या की राष्ट्रीय चैंपियनशिप जीती और पिछले चैंपियन जेडन सिमियू को पीछे छोड़ा। फ़ैसला आख़िरी राउंड में हुआ। महिलाओं में 15 साल की एलिज़ाबेथ कैसिडी माइना ने दो राउंड बाकी रहते ही ख़िताब पक्का कर लिया। दोनों को नई कारें मिलीं, हालाँकि ड्राइविंग लाइसेंस के लिए उन्हें अभी इंतज़ार करना होगा।"
+      },
+      "source": {
+        "name": "FIDE",
+        "url": "https://www.fide.com/11-year-old-nathaniel-manyeki-and-elizabeth-cassidy-crowned-2026-kenya-national-chess-champions/"
       }
     },
     {
@@ -422,40 +443,6 @@
       "source": {
         "name": "Polski Związek Szachowy",
         "url": "https://pzszach.pl/2026/12/08/gumularz-srebrnym-medalista-me-w-szachach-blyskawicznych/"
-      }
-    },
-    {
-      "id": "wc-game-12",
-      "date": "2026-12-08",
-      "category": "worldchampionship",
-      "title": {
-        "pl": "12. partia: Sindarov wygrywa w dniu urodzin",
-        "en": "Game 12: Sindarov wins on his birthday",
-        "ru": "12-я партия: Синдаров побеждает в день рождения",
-        "hi": "12वीं बाज़ी: सिंदारोव की जन्मदिन पर जीत"
-      },
-      "summary": {
-        "pl": "W dniu 21. urodzin Javokhir Sindarov wygrał czarnymi 12. partię meczu o mistrzostwo świata. Zagrał obronę rosyjską, poświęcił hetmana i zwyciężył w 33 ruchach. Prowadził już 7:5 i do tytułu brakowało mu tylko remisu.",
-        "en": "On his 21st birthday Javokhir Sindarov won game 12 of the world title match with Black. He played the Petrov Defence, sacrificed his queen and won in 33 moves. That made it 7 to 5, and he needed only a draw for the title.",
-        "ru": "В день своего 21-летия Жавохир Синдаров выиграл чёрными 12-ю партию матча за звание чемпиона мира. Он разыграл русскую партию, пожертвовал ферзя и победил на 33-м ходу. Счёт стал 7:5, и до титула ему оставалась одна ничья.",
-        "hi": "अपने 21वें जन्मदिन पर जावोखिर सिंदारोव ने विश्व चैंपियनशिप मैच की 12वीं बाज़ी काले मोहरों से जीती। उन्होंने पेत्रोव डिफ़ेंस खेला, अपना वज़ीर क़ुर्बान किया और 33 चालों में जीत गए। स्कोर 7-5 हो गया और ख़िताब के लिए उन्हें बस एक ड्रॉ चाहिए था।"
-      },
-      "source": {
-        "name": "FIDE",
-        "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-12-sindarov-scores-crucial-birthday-victory/"
-      },
-      "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
-      "moves": [
-        "e4",
-        "e5",
-        "Nf3",
-        "Nf6"
-      ],
-      "caption": {
-        "pl": "Debiut tej partii: obrona rosyjska.",
-        "en": "The opening of this game: the Petrov Defence.",
-        "ru": "Дебют этой партии: русская партия.",
-        "hi": "इस बाज़ी की ओपनिंग: पेत्रोव डिफ़ेंस।"
       }
     }
   ]
